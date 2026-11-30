@@ -327,7 +327,7 @@ export default function ServicesScrollSection() {
                                 </div>
 
                                 {/* MOBILE DESCRIPTION — ABOVE THE OVAL */}
-                                <div className="absolute left-5 right-5 top-[30%] flex justify-center text-center sm:hidden">
+                                <div className="absolute left-5 right-5 top-[25%] flex justify-center text-center sm:hidden">
                                     <p className="max-w-[360px] text-xs leading-relaxed text-neutral-500">
                                         {service.description}
                                     </p>
