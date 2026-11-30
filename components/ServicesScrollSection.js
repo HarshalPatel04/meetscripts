@@ -188,7 +188,12 @@ export default function ServicesScrollSection() {
                     )
                 );
 
-                const controlY = 130 - progress * 35;
+                const isMobile = window.innerWidth < 640;
+
+                const controlY = isMobile
+                    ? 55 - progress * 8
+                    : 130 - progress * 35;
+
                 const controlLeft = 220 - progress * 90;
                 const controlRight = 780 - progress * 90;
 
@@ -241,7 +246,7 @@ export default function ServicesScrollSection() {
             {/* STICKY VIEWPORT */}
             <div
                 ref={stickyRef}
-                className="sticky top-20 h-[calc(100svh-5rem)] min-h-[500px] overflow-hidden bg-white"
+                className="sticky top-16 h-[calc(100svh-4rem)] min-h-[500px] overflow-hidden isolate bg-white sm:top-20 sm:h-[calc(100svh-5rem)]"
             >
 
                 {/* HEADER */}
@@ -265,7 +270,7 @@ export default function ServicesScrollSection() {
                 <svg
                     viewBox="0 0 1000 500"
                     preserveAspectRatio="none"
-                    className="pointer-events-none absolute left-0 top-[14%] z-0 h-[80%] w-full overflow-visible"
+                    className="pointer-events-none absolute left-0 top-[18%] z-0 h-[62%] w-full overflow-visible sm:top-[14%] sm:h-[80%]"
                 >
                     <path
                         ref={arcRef}
@@ -309,20 +314,27 @@ export default function ServicesScrollSection() {
                             >
 
                                 {/* SERVICE TITLE ABOVE ARC */}
-                                <div className="absolute left-5 right-5 top-[20%] text-center sm:left-8 sm:right-8">
+                                <div className="absolute left-4 right-4 top-[13%] text-center sm:left-8 sm:right-8 sm:top-[20%]">
 
                                     <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.3em] text-[#df2929] sm:text-xs">
                                         SERVICE {service.number}
                                     </p>
 
-                                    <h2 className="text-4xl font-semibold leading-tight tracking-[-0.06em] sm:text-5xl md:text-6xl lg:text-7xl">
+                                    <h2 className="text-3xl font-semibold leading-tight tracking-[-0.06em] sm:text-5xl md:text-6xl lg:text-7xl">
                                         {service.title}
                                     </h2>
 
                                 </div>
 
-                                {/* DETAILS BELOW ARC */}
-                                <div className="absolute left-5 right-5 top-[55%] flex flex-col items-center text-center sm:left-8 sm:right-8">
+                                {/* MOBILE DESCRIPTION — ABOVE THE OVAL */}
+                                <div className="absolute left-5 right-5 top-[30%] flex justify-center text-center sm:hidden">
+                                    <p className="max-w-[360px] text-xs leading-relaxed text-neutral-500">
+                                        {service.description}
+                                    </p>
+                                </div>
+
+                                {/* DESKTOP DETAILS — KEEP EXISTING LAYOUT */}
+                                <div className="absolute left-5 right-5 top-[55%] hidden flex-col items-center text-center sm:flex sm:left-8 sm:right-8">
 
                                     <p className="max-w-xl text-sm leading-relaxed text-neutral-500 sm:text-base lg:text-lg">
                                         {service.description}
@@ -348,7 +360,31 @@ export default function ServicesScrollSection() {
                                         EXPLORE SERVICE
                                         <span className="text-lg">↗</span>
                                     </Link>
+                                </div>
 
+                                {/* MOBILE CATEGORIES — BELOW THE OVAL */}
+                                <div className="absolute left-4 right-4 top-[64%] flex flex-col items-center text-center sm:hidden">
+
+                                    <div className="flex max-w-[360px] flex-wrap justify-center gap-x-5 gap-y-4">
+                                        {service.categories.map((category) => (
+                                            <span
+                                                key={category}
+                                                className="flex items-center gap-2 text-[11px] font-medium text-neutral-600"
+                                            >
+                                                <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#df2929]" />
+                                                {category}
+                                            </span>
+                                        ))}
+                                    </div>
+
+                                    <Link
+                                        href={service.href}
+                                        tabIndex={isActive ? 0 : -1}
+                                        className="mt-6 inline-flex items-center gap-4 border-b border-[#df2929] pb-2 text-[10px] font-bold uppercase tracking-[0.18em] text-[#df2929]"
+                                    >
+                                        EXPLORE SERVICE
+                                        <span className="text-lg">↗</span>
+                                    </Link>
                                 </div>
                             </article>
                         );
