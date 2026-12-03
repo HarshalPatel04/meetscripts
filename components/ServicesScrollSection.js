@@ -252,16 +252,16 @@ export default function ServicesScrollSection() {
                 {/* HEADER */}
                 <div className="absolute left-5 right-5 top-6 z-[100] flex items-start justify-between sm:left-8 sm:right-8 lg:left-12 lg:right-12">
                     <div>
-                        <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929] sm:text-xs">
+                        <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929] sm:text-xs">
                             WHAT WE DO
                         </p>
 
-                        <p className="mt-1 text-[9px] font-medium uppercase tracking-[0.15em] text-neutral-400 sm:text-[10px]">
+                        <p className="mt-1 text-[13px] font-medium uppercase tracking-[0.15em] text-neutral-400 sm:text-[13px]">
                             FIVE CREATIVE DISCIPLINES
                         </p>
                     </div>
 
-                    <span className="text-[9px] font-bold uppercase tracking-[0.15em] text-neutral-400 sm:text-[10px]">
+                    <span className="text-[13px] font-bold uppercase tracking-[0.15em] text-neutral-400 sm:text-[13px]">
                         MEETSCRIPTS / 2026
                     </span>
                 </div>
@@ -316,7 +316,7 @@ export default function ServicesScrollSection() {
                                 {/* SERVICE TITLE ABOVE ARC */}
                                 <div className="absolute left-4 right-4 top-[13%] text-center sm:left-8 sm:right-8 sm:top-[20%]">
 
-                                    <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.3em] text-[#df2929] sm:text-xs">
+                                    <p className="mb-4 text-[13px] font-bold uppercase tracking-[0.3em] text-[#df2929] sm:text-xs">
                                         SERVICE {service.number}
                                     </p>
 
@@ -355,7 +355,7 @@ export default function ServicesScrollSection() {
                                     <Link
                                         href={service.href}
                                         tabIndex={isActive ? 0 : -1}
-                                        className="mt-8 inline-flex items-center gap-4 border-b border-[#df2929] pb-2 text-[10px] font-bold uppercase tracking-[0.18em] text-[#df2929] transition-colors hover:border-[#111111] hover:text-[#111111] sm:text-xs"
+                                        className="mt-8 inline-flex items-center gap-4 border-b border-[#df2929] pb-2 text-[13px] font-bold uppercase tracking-[0.18em] text-[#df2929] transition-colors hover:border-[#111111] hover:text-[#111111] sm:text-xs"
                                     >
                                         EXPLORE SERVICE
                                         <span className="text-lg">↗</span>
@@ -380,7 +380,7 @@ export default function ServicesScrollSection() {
                                     <Link
                                         href={service.href}
                                         tabIndex={isActive ? 0 : -1}
-                                        className="mt-6 inline-flex items-center gap-4 border-b border-[#df2929] pb-2 text-[10px] font-bold uppercase tracking-[0.18em] text-[#df2929]"
+                                        className="mt-6 inline-flex items-center gap-4 border-b border-[#df2929] pb-2 text-[13px] font-bold uppercase tracking-[0.18em] text-[#df2929]"
                                     >
                                         EXPLORE SERVICE
                                         <span className="text-lg">↗</span>
@@ -400,7 +400,7 @@ export default function ServicesScrollSection() {
                         <div className="flex items-center gap-3">
                             <span className="h-2 w-2 rounded-full bg-[#df2929]" />
 
-                            <span className="text-[9px] font-bold uppercase tracking-[0.18em] text-neutral-400 sm:text-[10px]">
+                            <span className="text-[13px] font-bold uppercase tracking-[0.18em] text-neutral-400 sm:text-[13px]">
                                 SCROLL TO EXPLORE
                             </span>
                         </div>

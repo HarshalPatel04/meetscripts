@@ -12,11 +12,11 @@ const services = [
     "Video Animation",
     "Website",
     "Marketing",
-    "Not sure yet",
+    "Other",
 ];
 
 const inputStyle =
-    "mt-2 w-full border border-neutral-200 bg-white px-4 py-4 text-sm text-[#111111] outline-none transition-colors placeholder:text-neutral-400 focus:border-[#df2929]";
+    "mt-2 w-full border border-neutral-200 bg-white px-4 py-4 text-md text-[#111111] outline-none transition-colors placeholder:text-neutral-400 focus:border-[#df2929]";
 
 export default function ContactPage() {
     return (
@@ -24,7 +24,7 @@ export default function ContactPage() {
             {/* HERO */}
             <section className="px-5 pb-16 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>CONTACT MEETSCRIPTS</span>
                         <span>LET&apos;S START A CONVERSATION</span>
                     </div>
@@ -77,7 +77,7 @@ export default function ContactPage() {
 
                         <div className="mt-12 space-y-8 border-t border-neutral-200 pt-8">
                             <div>
-                                <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-neutral-400">
+                                <p className="mb-3 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400">
                                     EMAIL
                                 </p>
 
@@ -90,7 +90,7 @@ export default function ContactPage() {
                             </div>
 
                             <div>
-                                <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-neutral-400">
+                                <p className="mb-3 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400">
                                     PHONE
                                 </p>
 
@@ -103,7 +103,7 @@ export default function ContactPage() {
                             </div>
 
                             <div>
-                                <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-neutral-400">
+                                <p className="mb-3 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400">
                                     WHAT WE DO
                                 </p>
 
@@ -117,7 +117,7 @@ export default function ContactPage() {
                                     ].map((item) => (
                                         <span
                                             key={item}
-                                            className="border border-neutral-200 bg-white px-3 py-2 text-xs text-neutral-600"
+                                            className="border border-neutral-200 bg-white px-3 py-2 text-[14px] text-neutral-600"
                                         >
                                             {item}
                                         </span>
@@ -157,7 +157,7 @@ export default function ContactPage() {
                                 <div>
                                     <label
                                         htmlFor="contact-name"
-                                        className="text-[10px] font-bold uppercase tracking-[0.15em] text-neutral-600"
+                                        className="text-[13px] font-bold uppercase tracking-[0.10em] text-neutral-600"
                                     >
                                         Your Name *
                                     </label>
@@ -176,7 +176,7 @@ export default function ContactPage() {
                                 <div>
                                     <label
                                         htmlFor="contact-email"
-                                        className="text-[10px] font-bold uppercase tracking-[0.15em] text-neutral-600"
+                                        className="text-[13px] font-bold uppercase tracking-[0.10em] text-neutral-600"
                                     >
                                         Email Address *
                                     </label>
@@ -197,7 +197,7 @@ export default function ContactPage() {
                                 <div>
                                     <label
                                         htmlFor="contact-phone"
-                                        className="text-[10px] font-bold uppercase tracking-[0.15em] text-neutral-600"
+                                        className="text-[13px] font-bold uppercase tracking-[0.10em] text-neutral-600"
                                     >
                                         Phone Number
                                     </label>
@@ -215,7 +215,7 @@ export default function ContactPage() {
                                 <div>
                                     <label
                                         htmlFor="contact-service"
-                                        className="text-[10px] font-bold uppercase tracking-[0.15em] text-neutral-600"
+                                        className="text-[13px] font-bold uppercase tracking-[0.10em] text-neutral-600"
                                     >
                                         What Do You Need? *
                                     </label>
@@ -243,7 +243,7 @@ export default function ContactPage() {
                             <div>
                                 <label
                                     htmlFor="contact-message"
-                                    className="text-[10px] font-bold uppercase tracking-[0.15em] text-neutral-600"
+                                    className="text-[13px] font-bold uppercase tracking-[0.10em] text-neutral-600"
                                 >
                                     Tell Us About Your Project
                                 </label>

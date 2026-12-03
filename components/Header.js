@@ -30,7 +30,7 @@ export default function Header() {
                         MEETSCRIPTS<span className="text-[#df2929]">.</span>
                     </span>
 
-                    <span className="mt-1 text-[9px] font-semibold tracking-[0.32em] text-neutral-500">
+                    <span className="mt-1 text-[13px] font-semibold tracking-[0.32em] text-neutral-500">
                         TECHNOLOGIES
                     </span>
                 </Link>
@@ -41,7 +41,7 @@ export default function Header() {
                         <Link
                             key={item.href}
                             href={item.href}
-                            className="group relative py-2 text-[13px] font-semibold text-neutral-600 transition-colors hover:text-[#df2929]"
+                            className="group relative py-2 text-[16px] font-semibold text-neutral-600 transition-colors hover:text-[#df2929]"
                         >
                             {item.label}
 
@@ -53,7 +53,7 @@ export default function Header() {
                 {/* DESKTOP CTA */}
                 <Link
                     href="/contact"
-                    className="hidden items-center gap-5 bg-[#df2929] px-5 py-3.5 text-[11px] font-bold uppercase tracking-[0.13em] text-white transition-colors hover:bg-[#111111] lg:inline-flex"
+                    className="hidden items-center gap-5 bg-[#df2929] px-5 py-3.5 text-[14px] font-bold uppercase tracking-[0.13em] text-white transition-colors hover:bg-[#111111] lg:inline-flex"
                 >
                     LET&apos;S TALK
                     <ArrowUpRight size={16} />
@@ -107,7 +107,7 @@ export default function Header() {
                         <ArrowUpRight size={18} />
                     </Link>
 
-                    <div className="mt-7 flex items-center justify-between text-[9px] font-semibold uppercase tracking-[0.18em] text-neutral-400">
+                    <div className="mt-7 flex items-center justify-between text-[13px] font-semibold uppercase tracking-[0.18em] text-neutral-400">
                         <span>MEETSCRIPTS TECHNOLOGIES</span>
                         <span>CREATIVITY WITH PURPOSE</span>
                     </div>

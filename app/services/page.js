@@ -85,7 +85,7 @@ export default function ServicesPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>MEETSCRIPTS TECHNOLOGIES</span>
                         <span>OUR SERVICES / 01—05</span>
                     </div>
@@ -228,7 +228,7 @@ export default function ServicesPage() {
             {/* CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
                         <span>HAVE A PROJECT IN MIND?</span>
                         <span>LET&apos;S CREATE SOMETHING GREAT</span>
                     </div>

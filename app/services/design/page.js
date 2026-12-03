@@ -51,7 +51,7 @@ export default function GraphicsDesignPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>OUR SERVICES / GRAPHICS DESIGN</span>
                         <span>01 — 05</span>
                     </div>
@@ -88,7 +88,7 @@ export default function GraphicsDesignPage() {
 
                         {/* ABSTRACT DESIGN VISUAL */}
                         <div className="relative mx-auto aspect-[4/4.5] w-full max-w-lg bg-neutral-100 p-5 sm:p-8">
-                            <div className="absolute right-5 top-5 text-[9px] font-bold tracking-[0.2em] text-neutral-400 sm:right-8 sm:top-8">
+                            <div className="absolute right-5 top-5 text-[13px] font-bold tracking-[0.2em] text-neutral-400 sm:right-8 sm:top-8">
                                 CREATIVE DEPARTMENT / 001
                             </div>
 
@@ -106,7 +106,7 @@ export default function GraphicsDesignPage() {
                                 <span className="text-[#111111]">MARK.</span>
                             </div>
 
-                            <div className="absolute bottom-5 right-5 flex items-end justify-between gap-8 text-[9px] font-bold uppercase tracking-[0.18em] text-neutral-500 sm:bottom-8 sm:right-8 sm:text-[10px]">
+                            <div className="absolute bottom-5 right-5 flex items-end justify-between gap-8 text-[13px] font-bold uppercase tracking-[0.18em] text-neutral-500 sm:bottom-8 sm:right-8 sm:text-[13px]">
                                 <span>
                                     IDENTITY
                                     <br />
@@ -141,7 +141,7 @@ export default function GraphicsDesignPage() {
             {/* INTRO */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>01 — THE IMPORTANCE OF DESIGN</span>
                         <span>VISUAL COMMUNICATION</span>
                     </div>

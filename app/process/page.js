@@ -112,7 +112,7 @@ export default function ProcessPage() {
 
                 <div className="mx-auto max-w-7xl">
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[10px]">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[13px]">
                         <span>MEETSCRIPTS TECHNOLOGIES</span>
                         <span>04 — OUR PROCESS</span>
                     </div>
@@ -163,7 +163,7 @@ export default function ProcessPage() {
                                     {step.number}
                                 </span>
 
-                                <span className="text-[10px] font-bold uppercase tracking-[0.13em] text-neutral-500">
+                                <span className="text-[13px] font-bold uppercase tracking-[0.13em] text-neutral-500">
                                     {step.title}
                                 </span>
                             </div>
@@ -188,7 +188,7 @@ export default function ProcessPage() {
                     <div className="flex flex-wrap items-end justify-between gap-5 border-b border-neutral-200 pb-7">
 
                         <div>
-                            <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-4 text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 01 — THE PROCESS
                             </p>
 
@@ -197,7 +197,7 @@ export default function ProcessPage() {
                             </h2>
                         </div>
 
-                        <span className="text-[10px] font-bold uppercase tracking-[0.15em] text-neutral-400">
+                        <span className="text-[13px] font-bold uppercase tracking-[0.15em] text-neutral-400">
                             FROM IDEA TO LAUNCH
                         </span>
 
@@ -224,7 +224,7 @@ export default function ProcessPage() {
                                 {/* MAIN TITLE */}
                                 <div>
 
-                                    <p className="mb-4 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[10px]">
+                                    <p className="mb-4 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[13px]">
                                         {step.eyebrow}
                                     </p>
 
@@ -248,7 +248,7 @@ export default function ProcessPage() {
                                         {step.details.map((detail) => (
                                             <span
                                                 key={detail}
-                                                className="flex items-center gap-2 text-[10px] font-medium text-neutral-500 sm:text-xs"
+                                                className="flex items-center gap-2 text-[13px] font-medium text-neutral-500 sm:text-xs"
                                             >
                                                 <span className="h-1.5 w-1.5 rounded-full bg-[#df2929]" />
                                                 {detail}
@@ -264,7 +264,7 @@ export default function ProcessPage() {
                                         {step.number}
                                     </span>
 
-                                    <span className="mt-1 text-[9px] font-bold uppercase tracking-[0.18em] text-neutral-400">
+                                    <span className="mt-1 text-[13px] font-bold uppercase tracking-[0.18em] text-neutral-400">
                                         {step.label}
                                     </span>
                                 </div>
@@ -277,7 +277,7 @@ export default function ProcessPage() {
                     {/* TIMELINE FOOTER */}
                     <div className="mt-8 flex items-center justify-between gap-5">
 
-                        <span className="text-[9px] font-bold uppercase tracking-[0.15em] text-neutral-400">
+                        <span className="text-[13px] font-bold uppercase tracking-[0.15em] text-neutral-400">
                             EVERY DETAIL HAS A PURPOSE.
                         </span>
 
@@ -298,7 +298,7 @@ export default function ProcessPage() {
 
                 <div className="mx-auto max-w-7xl">
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[10px]">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[13px]">
                         <span>02 — COLLABORATION</span>
                         <span>BUILT TOGETHER</span>
                     </div>
@@ -308,7 +308,7 @@ export default function ProcessPage() {
                         {/* LEFT */}
                         <div>
 
-                            <p className="mb-5 text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 GOOD WORK IS COLLABORATIVE
                             </p>
 
@@ -386,7 +386,7 @@ export default function ProcessPage() {
 
                 <div className="mx-auto max-w-7xl">
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/15 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-white/40 sm:text-[10px]">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/15 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-white/40 sm:text-[13px]">
                         <span>03 — WHAT TO EXPECT</span>
                         <span>OUR WORKING MODEL</span>
                     </div>
@@ -450,7 +450,7 @@ export default function ProcessPage() {
 
                 <div className="mx-auto max-w-7xl">
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/25 pb-6 text-[9px] font-bold uppercase tracking-[0.2em] text-white/70 sm:text-[10px]">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/25 pb-6 text-[13px] font-bold uppercase tracking-[0.2em] text-white/70 sm:text-[13px]">
                         <span>04 — YOUR NEXT STEP</span>
                         <span>READY WHEN YOU ARE</span>
                     </div>
@@ -459,7 +459,7 @@ export default function ProcessPage() {
 
                         <div>
 
-                            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/70">
+                            <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-white/70">
                                 HAVE AN IDEA, A GOAL OR A PROJECT?
                             </p>
 

@@ -71,7 +71,7 @@ export default function MarketingPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>OUR SERVICES / MARKETING</span>
                         <span>05 — 05</span>
                     </div>
@@ -108,7 +108,7 @@ export default function MarketingPage() {
 
                         {/* MARKETING VISUAL */}
                         <div className="relative mx-auto aspect-[4/4.5] w-full max-w-lg overflow-hidden bg-[#111111] p-6 text-white sm:p-9">
-                            <div className="flex items-center justify-between text-[9px] font-bold uppercase tracking-[0.2em] text-white/50">
+                            <div className="flex items-center justify-between text-[13px] font-bold uppercase tracking-[0.2em] text-white/50">
                                 <span>MARKETING STUDIO / 005</span>
                                 <span>IDEAS INTO ACTION</span>
                             </div>
@@ -118,7 +118,7 @@ export default function MarketingPage() {
                             <div className="absolute right-[8%] top-[23%] h-48 w-48 rounded-full border border-white/40 sm:h-64 sm:w-64" />
 
                             <div className="absolute left-[10%] top-[26%] z-10">
-                                <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-white/60">
+                                <span className="text-[13px] font-bold uppercase tracking-[0.2em] text-white/60">
                                     BE SEEN. BE REMEMBERED.
                                 </span>
 
@@ -165,7 +165,7 @@ export default function MarketingPage() {
             {/* INTRO */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>01 — MARKETING WITH PURPOSE</span>
                         <span>RELEVANCE OVER NOISE</span>
                     </div>
@@ -225,7 +225,7 @@ export default function MarketingPage() {
                                 </span>
 
                                 <div>
-                                    <span className="mb-2 block text-[9px] font-bold uppercase tracking-[0.16em] text-neutral-400">
+                                    <span className="mb-2 block text-[13px] font-bold uppercase tracking-[0.16em] text-neutral-400">
                                         {service.tag}
                                     </span>
 
@@ -250,7 +250,7 @@ export default function MarketingPage() {
             {/* PROCESS */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>02 — OUR APPROACH</span>
                         <span>STRATEGY TO EXECUTION</span>
                     </div>
@@ -299,7 +299,7 @@ export default function MarketingPage() {
             {/* CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
                         <span>READY TO GROW YOUR BRAND?</span>
                         <span>LET&apos;S MAKE A PLAN</span>
                     </div>

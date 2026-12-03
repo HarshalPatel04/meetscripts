@@ -67,7 +67,7 @@ export default function AboutPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>ABOUT MEETSCRIPTS</span>
                         <span>CREATIVITY WITH PURPOSE</span>
                     </div>
@@ -116,7 +116,7 @@ export default function AboutPage() {
 
                         <div className="relative z-10 flex flex-col justify-between gap-12 lg:flex-row lg:items-end">
                             <div>
-                                <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/50">
+                                <span className="text-[13px] font-bold uppercase tracking-[0.2em] text-white/50">
                                     OUR BELIEF
                                 </span>
 
@@ -140,7 +140,7 @@ export default function AboutPage() {
             {/* WHO WE ARE */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>01 — WHO WE ARE</span>
                         <span>BEHIND THE WORK</span>
                     </div>
@@ -232,7 +232,7 @@ export default function AboutPage() {
             {/* VALUES */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>03 — HOW WE THINK</span>
                         <span>THE WAY WE APPROACH OUR WORK</span>
                     </div>
@@ -278,7 +278,7 @@ export default function AboutPage() {
             {/* HOW WE WORK */}
             <section className="px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>04 — WORKING TOGETHER</span>
                         <span>A CLEARER WAY FORWARD</span>
                     </div>
@@ -348,7 +348,7 @@ export default function AboutPage() {
             {/* CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
                         <span>THIS COULD BE THE START OF SOMETHING GOOD</span>
                         <span>MEETSCRIPTS TECHNOLOGIES</span>
                     </div>

@@ -85,7 +85,7 @@ export default function VideoAnimationPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>OUR SERVICES / VIDEO ANIMATION</span>
                         <span>03 — 05</span>
                     </div>
@@ -122,7 +122,7 @@ export default function VideoAnimationPage() {
 
                         {/* VIDEO-INSPIRED VISUAL */}
                         <div className="relative mx-auto aspect-[4/4.5] w-full max-w-lg overflow-hidden bg-[#111111] p-6 text-white sm:p-9">
-                            <div className="flex items-center justify-between text-[9px] font-bold uppercase tracking-[0.2em] text-white/50">
+                            <div className="flex items-center justify-between text-[13px] font-bold uppercase tracking-[0.2em] text-white/50">
                                 <span>VISUAL STUDIO / 003</span>
                                 <span>REC ●</span>
                             </div>
@@ -142,7 +142,7 @@ export default function VideoAnimationPage() {
                             </div>
 
                             <div className="absolute bottom-[13%] left-6 right-6 sm:left-9 sm:right-9">
-                                <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                                <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                     EVERY FRAME HAS A PURPOSE
                                 </p>
 
@@ -155,7 +155,7 @@ export default function VideoAnimationPage() {
                                 </h2>
                             </div>
 
-                            <div className="absolute bottom-6 right-6 text-[9px] font-semibold uppercase tracking-[0.2em] text-white/40 sm:bottom-9 sm:right-9">
+                            <div className="absolute bottom-6 right-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/40 sm:bottom-9 sm:right-9">
                                 PLAY / PAUSE / REPEAT
                             </div>
                         </div>
@@ -182,7 +182,7 @@ export default function VideoAnimationPage() {
             {/* INTRO */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>01 — VISUAL COMMUNICATION</span>
                         <span>MORE THAN JUST VIDEO</span>
                     </div>
@@ -243,7 +243,7 @@ export default function VideoAnimationPage() {
                                 </span>
 
                                 <div>
-                                    <span className="mb-2 block text-[9px] font-bold uppercase tracking-[0.16em] text-neutral-400">
+                                    <span className="mb-2 block text-[13px] font-bold uppercase tracking-[0.16em] text-neutral-400">
                                         {service.tag}
                                     </span>
 
@@ -268,7 +268,7 @@ export default function VideoAnimationPage() {
             {/* PROCESS */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>02 — OUR APPROACH</span>
                         <span>IDEA TO FINAL FRAME</span>
                     </div>
@@ -317,7 +317,7 @@ export default function VideoAnimationPage() {
             {/* CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
                         <span>HAVE A STORY TO TELL?</span>
                         <span>LET&apos;S CREATE IT</span>
                     </div>

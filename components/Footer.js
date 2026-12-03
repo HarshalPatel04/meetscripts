@@ -29,7 +29,7 @@ export default function Footer() {
                                 MEETSCRIPTS<span className="text-[#df2929]">.</span>
                             </span>
 
-                            <span className="mt-2 text-[10px] font-semibold tracking-[0.32em] text-white/50">
+                            <span className="mt-2 text-[13px] font-semibold tracking-[0.32em] text-white/50">
                                 TECHNOLOGIES
                             </span>
                         </Link>
@@ -50,7 +50,7 @@ export default function Footer() {
 
                     {/* SERVICES */}
                     <div>
-                        <h3 className="mb-7 text-[10px] font-bold uppercase tracking-[0.2em] text-white/40">
+                        <h3 className="mb-7 text-[12px] font-bold uppercase tracking-[0.2em] text-white/40">
                             SERVICES
                         </h3>
 
@@ -59,7 +59,7 @@ export default function Footer() {
                                 <li key={service.href}>
                                     <Link
                                         href={service.href}
-                                        className="group inline-flex items-center gap-2 text-sm text-white/70 transition-colors hover:text-[#df2929]"
+                                        className="group inline-flex items-center gap-2 text-md text-white/70 transition-colors hover:text-[#df2929]"
                                     >
                                         {service.label}
                                         <span className="text-xs opacity-0 transition-all group-hover:translate-x-1 group-hover:opacity-100">
@@ -73,7 +73,7 @@ export default function Footer() {
 
                     {/* COMPANY */}
                     <div>
-                        <h3 className="mb-7 text-[10px] font-bold uppercase tracking-[0.2em] text-white/40">
+                        <h3 className="mb-7 text-[12px] font-bold uppercase tracking-[0.2em] text-white/40">
                             COMPANY
                         </h3>
 
@@ -82,7 +82,7 @@ export default function Footer() {
                                 <li key={item.href}>
                                     <Link
                                         href={item.href}
-                                        className="group inline-flex items-center gap-2 text-sm text-white/70 transition-colors hover:text-[#df2929]"
+                                        className="group inline-flex items-center gap-2 text-md text-white/70 transition-colors hover:text-[#df2929]"
                                     >
                                         {item.label}
                                         <span className="text-xs opacity-0 transition-all group-hover:translate-x-1 group-hover:opacity-100">
@@ -96,32 +96,32 @@ export default function Footer() {
 
                     {/* CONTACT */}
                     <div>
-                        <h3 className="mb-7 text-[10px] font-bold uppercase tracking-[0.2em] text-white/40">
+                        <h3 className="mb-7 text-[12px] font-bold uppercase tracking-[0.2em] text-white/40">
                             GET IN TOUCH
                         </h3>
 
                         <div className="space-y-6">
                             <div>
-                                <p className="mb-2 text-[9px] font-bold uppercase tracking-[0.18em] text-white/35">
+                                <p className="mb-2 text-[13px] font-bold uppercase tracking-[0.18em] text-white/35">
                                     EMAIL
                                 </p>
 
                                 <a
                                     href="mailto:ms@meetscriptstech.com"
-                                    className="break-all text-sm text-white/75 transition-colors hover:text-[#df2929]"
+                                    className="break-all text-md text-white/75 transition-colors hover:text-[#df2929]"
                                 >
                                     ms@meetscriptstech.com
                                 </a>
                             </div>
 
                             <div>
-                                <p className="mb-2 text-[9px] font-bold uppercase tracking-[0.18em] text-white/35">
+                                <p className="mb-2 text-[13px] font-bold uppercase tracking-[0.18em] text-white/35">
                                     PHONE
                                 </p>
 
                                 <a
                                     href="tel:+919854090395"
-                                    className="text-sm text-white/75 transition-colors hover:text-[#df2929]"
+                                    className="text-md text-white/75 transition-colors hover:text-[#df2929]"
                                 >
                                     +91 98540 90395
                                 </a>
@@ -129,7 +129,7 @@ export default function Footer() {
 
                             <Link
                                 href="/contact"
-                                className="inline-flex items-center gap-3 bg-[#df2929] px-5 py-4 text-[10px] font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
+                                className="inline-flex items-center gap-3 bg-[#df2929] px-5 py-4 text-[14px] font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
                             >
                                 CONTACT OUR TEAM
                                 <ArrowUpRight size={16} />
@@ -146,7 +146,7 @@ export default function Footer() {
                 </div>
 
                 {/* BOTTOM BAR */}
-                <div className="flex flex-col gap-4 border-t border-white/10 py-6 text-[10px] font-medium uppercase tracking-[0.12em] text-white/40 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex flex-col gap-4 border-t border-white/10 py-6 text-[13px] font-medium uppercase tracking-[0.12em] text-white/40 sm:flex-row sm:items-center sm:justify-between">
                     <p>
                         © {new Date().getFullYear()} MEETSCRIPTS TECHNOLOGIES. ALL RIGHTS
                         RESERVED.

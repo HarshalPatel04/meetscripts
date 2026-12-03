@@ -50,7 +50,7 @@ export default function PrintingPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>OUR SERVICES / PRINTING SOLUTIONS</span>
                         <span>02 — 05</span>
                     </div>
@@ -85,14 +85,14 @@ export default function PrintingPage() {
 
                         {/* PRINT COMPOSITION */}
                         <div className="relative mx-auto aspect-[4/4.5] w-full max-w-lg overflow-hidden bg-neutral-100 p-5 sm:p-8">
-                            <div className="absolute left-7 top-7 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:left-10 sm:top-10">
+                            <div className="absolute left-7 top-7 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:left-10 sm:top-10">
                                 PRINT STUDIO / 002
                             </div>
 
                             <div className="absolute left-[12%] top-[20%] h-[57%] w-[70%] rotate-[-8deg] border border-neutral-200 bg-white shadow-xl shadow-black/10" />
 
                             <div className="absolute left-[20%] top-[25%] h-[55%] w-[67%] rotate-[5deg] bg-[#df2929] p-5 text-white shadow-2xl shadow-black/20 sm:p-8">
-                                <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-white/70">
+                                <span className="text-[13px] font-bold uppercase tracking-[0.2em] text-white/70">
                                     MAKE IT VISIBLE
                                 </span>
 
@@ -112,7 +112,7 @@ export default function PrintingPage() {
                                 </div>
                             </div>
 
-                            <div className="absolute bottom-[9%] right-[7%] flex h-20 w-20 rotate-12 items-center justify-center rounded-full bg-[#111111] text-center text-[9px] font-bold uppercase leading-tight tracking-wider text-white sm:h-24 sm:w-24">
+                            <div className="absolute bottom-[9%] right-[7%] flex h-20 w-20 rotate-12 items-center justify-center rounded-full bg-[#111111] text-center text-[13px] font-bold uppercase leading-tight tracking-wider text-white sm:h-24 sm:w-24">
                                 MADE
                                 <br />
                                 TO
@@ -120,7 +120,7 @@ export default function PrintingPage() {
                                 STAND OUT
                             </div>
 
-                            <div className="absolute bottom-5 left-5 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:bottom-8 sm:left-8">
+                            <div className="absolute bottom-5 left-5 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:bottom-8 sm:left-8">
                                 DESIGN / PRINT / DELIVER
                             </div>
                         </div>
@@ -146,7 +146,7 @@ export default function PrintingPage() {
             {/* INTRO */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>01 — WHY PRINT MATTERS</span>
                         <span>BEYOND THE SCREEN</span>
                     </div>
@@ -204,7 +204,7 @@ export default function PrintingPage() {
                                 </span>
 
                                 <div>
-                                    <span className="mb-2 block text-[9px] font-bold uppercase tracking-[0.16em] text-neutral-400">
+                                    <span className="mb-2 block text-[13px] font-bold uppercase tracking-[0.16em] text-neutral-400">
                                         {service.tag}
                                     </span>
 
@@ -229,7 +229,7 @@ export default function PrintingPage() {
             {/* CUSTOM PRINT CTA */}
             <section className="bg-[#df2929] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/25 pb-6 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/70 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/25 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/70 sm:text-xs">
                         <span>HAVE SOMETHING SPECIFIC IN MIND?</span>
                         <span>LET&apos;S TALK PRINT</span>
                     </div>

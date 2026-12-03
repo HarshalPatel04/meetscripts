@@ -91,7 +91,7 @@ export default function Home() {
       {/* HERO */}
       <section className="px-5 pb-6 pt-10 sm:px-8 sm:pb-6 lg:px-12 lg:pt-6">
         <div className="mx-auto max-w-[1600px]">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-500 sm:text-[10px]">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-500 sm:text-[13px]">
             <span>MEETSCRIPTS TECHNOLOGIES</span>
             <span>DESIGN · PRINT · VIDEO · WEB · MARKETING</span>
           </div>
@@ -99,7 +99,7 @@ export default function Home() {
           <div className="grid gap-12 pt-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center lg:gap-16 lg:pt-14">
             {/* POSTER */}
             <div className="mx-auto w-full max-w-xl">
-              <div className="mb-3 flex items-center justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-neutral-400">
+              <div className="mb-3 flex items-center justify-between text-[13px] font-bold uppercase tracking-[0.18em] text-neutral-400">
                 <span>CREATIVE THINKING</span>
                 <span>01 / 05</span>
               </div>
@@ -110,7 +110,7 @@ export default function Home() {
                 <div className="absolute bottom-[17%] right-[12%] h-[38%] w-[38%] rounded-full border-[18px] border-white sm:border-[26px]" />
 
                 <div className="absolute left-[8%] top-[17%] z-10">
-                  <p className="mb-5 text-[9px] font-bold uppercase tracking-[0.22em] text-neutral-500 sm:text-xs">
+                  <p className="mb-5 text-[13px] font-bold uppercase tracking-[0.22em] text-neutral-500 sm:text-xs">
                     IDEAS INTO IMPACT
                   </p>
 
@@ -123,7 +123,7 @@ export default function Home() {
                   </h1>
                 </div>
 
-                <div className="absolute bottom-6 left-6 right-6 z-10 flex items-end justify-between text-[8px] font-bold uppercase tracking-[0.15em] text-neutral-500 sm:bottom-9 sm:left-9 sm:right-9 sm:text-[10px]">
+                <div className="absolute bottom-6 left-6 right-6 z-10 flex items-end justify-between text-[8px] font-bold uppercase tracking-[0.15em] text-neutral-500 sm:bottom-9 sm:left-9 sm:right-9 sm:text-[13px]">
                   <span>
                     THINK DIFFERENTLY.
                     <br />
@@ -133,7 +133,7 @@ export default function Home() {
                 </div>
               </div>
 
-              <div className="mt-3 flex items-center justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-neutral-400">
+              <div className="mt-3 flex items-center justify-between text-[13px] font-bold uppercase tracking-[0.18em] text-neutral-400">
                 <span>DESIGN THAT CONNECTS.</span>
                 <span>↘</span>
               </div>
@@ -142,7 +142,7 @@ export default function Home() {
             {/* PROJECT COLLAGE */}
             <div className="w-full">
               {/* HEADER */}
-              <div className="mb-3 flex items-center justify-between text-[9px] font-bold uppercase tracking-[0.18em] text-neutral-400">
+              <div className="mb-3 flex items-center justify-between text-[13px] font-bold uppercase tracking-[0.18em] text-neutral-400">
                 <span>SELECTED PROJECTS</span>
                 <span>02 / 05</span>
               </div>
@@ -175,7 +175,7 @@ export default function Home() {
                     />
                   </div>
 
-                  <div className="flex items-center justify-between px-1 pb-1 pt-2 text-[7px] font-black uppercase tracking-[0.1em] text-[#df2929] sm:text-[9px]">
+                  <div className="flex items-center justify-between px-1 pb-1 pt-2 text-[7px] font-black uppercase tracking-[0.1em] text-[#df2929] sm:text-[13px]">
                     <span>01 / DIGITAL</span>
                     <span className="text-sm">↗</span>
                   </div>
@@ -217,7 +217,7 @@ export default function Home() {
                     />
                   </div>
 
-                  <div className="flex items-center justify-between px-1 pb-1 pt-2 text-[7px] font-black uppercase tracking-[0.1em] text-[#df2929] sm:text-[9px]">
+                  <div className="flex items-center justify-between px-1 pb-1 pt-2 text-[7px] font-black uppercase tracking-[0.1em] text-[#df2929] sm:text-[13px]">
                     <span>03 / CAMPAIGN</span>
                     <span className="text-sm">↗</span>
                   </div>
@@ -230,7 +230,7 @@ export default function Home() {
               </div>
 
               {/* FOOTER */}
-              <div className="mt-3 flex items-center justify-between gap-3 text-[8px] font-bold uppercase tracking-[0.12em] text-neutral-400 sm:text-[9px]">
+              <div className="mt-3 flex items-center justify-between gap-3 text-[8px] font-bold uppercase tracking-[0.12em] text-neutral-400 sm:text-[13px]">
                 <span>CREATIVE WORK, MADE WITH PURPOSE.</span>
 
                 <Link
@@ -243,7 +243,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-neutral-200 pt-5 text-[9px] font-bold uppercase tracking-[0.18em] text-neutral-500 sm:text-[10px]">
+          <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-neutral-200 pt-5 text-[13px] font-bold uppercase tracking-[0.18em] text-neutral-500 sm:text-[13px]">
             <span>ONE CREATIVE PARTNER. FIVE WAYS TO GROW.</span>
             <a
               href="#services"
@@ -259,7 +259,7 @@ export default function Home() {
       {/* INTRO */}
       <section className="px-5 py-6 sm:px-8 lg:px-12 lg:py-10">
         <div className="mx-auto max-w-7xl">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[10px]">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[16px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[13px]">
             <span>01 — WHO WE ARE</span>
             <span>IDEAS MADE USEFUL</span>
           </div>
@@ -307,7 +307,7 @@ export default function Home() {
                 <p className="text-4xl font-semibold tracking-[-0.06em] text-[#df2929] sm:text-5xl">
                   {value}
                 </p>
-                <p className="mt-2 text-[9px] font-bold uppercase tracking-[0.13em] text-neutral-500 sm:text-[10px]">
+                <p className="mt-2 text-[13px] font-bold uppercase tracking-[0.13em] text-neutral-500 sm:text-[13px]">
                   {label}
                 </p>
               </div>
@@ -324,7 +324,7 @@ export default function Home() {
         className="scroll-mt-20 bg-[#df2929] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10"
       >
         <div className="mx-auto max-w-7xl">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/25 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-white/70 sm:text-[10px]">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/25 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-white/70 sm:text-[13px]">
             <span>02 — WHAT WE DO</span>
             <span>FIVE CORE CATEGORIES</span>
           </div>
@@ -366,7 +366,7 @@ export default function Home() {
                     {category.services.map((service) => (
                       <span
                         key={service}
-                        className="border border-white/30 px-3 py-2 text-[10px] font-medium text-white/85 sm:text-xs"
+                        className="border border-white/30 px-3 py-2 text-[13px] font-medium text-white/85 sm:text-xs"
                       >
                         {service}
                       </span>
@@ -381,7 +381,7 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 text-[9px] font-bold uppercase tracking-[0.16em] text-white/70 sm:text-[10px]">
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 text-[13px] font-bold uppercase tracking-[0.16em] text-white/70 sm:text-[13px]">
             <span>THOUGHTFUL CREATIVE. PRACTICAL EXECUTION.</span>
             <Link
               href="/services"
@@ -398,7 +398,7 @@ export default function Home() {
         <div className="mx-auto max-w-7xl">
 
           {/* SECTION HEADER */}
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-300 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-500 sm:text-[10px]">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-300 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-500 sm:text-[13px]">
             <span>03 — EXPERIENCE & SELECTED WORK</span>
             <span>THOUGHT. CREATIVITY. EXECUTION.</span>
           </div>
@@ -413,14 +413,14 @@ export default function Home() {
               <div className="absolute -right-12 top-32 h-52 w-52 rounded-full border border-[#df2929]/50 sm:h-72 sm:w-72" />
 
               <div className="relative z-10 flex items-center justify-between">
-                <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/50">
+                <span className="text-[13px] font-bold uppercase tracking-[0.2em] text-white/50">
                   OUR EXPERIENCE
                 </span>
                 <span className="text-[#df2929]">✳</span>
               </div>
 
               <div className="relative z-10 py-12">
-                <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
                   FIVE CREATIVE DISCIPLINES
                 </p>
 
@@ -451,7 +451,7 @@ export default function Home() {
                     className="group flex items-center justify-between gap-4"
                   >
                     <div className="flex items-center gap-4">
-                      <span className="text-[10px] font-bold text-[#df2929]">
+                      <span className="text-[13px] font-bold text-[#df2929]">
                         {number}
                       </span>
                       <span className="text-sm font-medium text-white/75 transition-colors group-hover:text-white">
@@ -476,7 +476,7 @@ export default function Home() {
 
               <div className="flex items-end justify-between gap-4 pb-7">
                 <div>
-                  <p className="mb-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                  <p className="mb-3 text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
                     A CLOSER LOOK AT OUR WORK
                   </p>
                   <h3 className="text-3xl font-semibold tracking-[-0.05em] sm:text-4xl">
@@ -486,7 +486,7 @@ export default function Home() {
 
                 <Link
                   href="/work"
-                  className="hidden items-center gap-3 border-b border-[#111111] pb-2 text-[10px] font-bold uppercase tracking-wider transition-colors hover:border-[#df2929] hover:text-[#df2929] sm:inline-flex"
+                  className="hidden items-center gap-3 border-b border-[#111111] pb-2 text-[13px] font-bold uppercase tracking-wider transition-colors hover:border-[#df2929] hover:text-[#df2929] sm:inline-flex"
                 >
                   VIEW ALL <span className="text-lg">↗</span>
                 </Link>
@@ -513,7 +513,7 @@ export default function Home() {
                   </span>
 
                   <div className="absolute bottom-5 left-5 text-white sm:bottom-8 sm:left-8">
-                    <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-white/70">
+                    <span className="text-[13px] font-bold uppercase tracking-[0.2em] text-white/70">
                       FEATURED WORK / 01
                     </span>
                     <h4 className="mt-2 text-2xl font-semibold tracking-[-0.04em] sm:text-3xl">
@@ -543,7 +543,7 @@ export default function Home() {
 
                   <div className="mt-3 flex items-center justify-between gap-2">
                     <span className="text-xs font-semibold">Creative design</span>
-                    <span className="text-[9px] font-bold text-neutral-400">02</span>
+                    <span className="text-[13px] font-bold text-neutral-400">02</span>
                   </div>
                 </Link>
 
@@ -564,7 +564,7 @@ export default function Home() {
 
                   <div className="mt-3 flex items-center justify-between gap-2">
                     <span className="text-xs font-semibold">Visual campaigns</span>
-                    <span className="text-[9px] font-bold text-neutral-400">03</span>
+                    <span className="text-[13px] font-bold text-neutral-400">03</span>
                   </div>
                 </Link>
 
@@ -572,7 +572,7 @@ export default function Home() {
 
               <Link
                 href="/work"
-                className="mt-7 inline-flex w-fit items-center gap-4 border-b border-[#111111] pb-2 text-[10px] font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929] sm:hidden"
+                className="mt-7 inline-flex w-fit items-center gap-4 border-b border-[#111111] pb-2 text-[13px] font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929] sm:hidden"
               >
                 VIEW ALL PROJECTS <span className="text-xl">↗</span>
               </Link>
@@ -586,7 +586,7 @@ export default function Home() {
       {/* APPROACH */}
       <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
         <div className="mx-auto max-w-7xl">
-          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[10px]">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[13px]">
             <span>04 — HOW WE WORK</span>
             <span>FROM FIRST THOUGHT TO FINAL DELIVERY</span>
           </div>
@@ -642,14 +642,14 @@ export default function Home() {
       {/* CTA */}
       <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
         <div className="mx-auto max-w-7xl">
-          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[9px] font-bold uppercase tracking-[0.2em] text-white/45 sm:text-[10px]">
+          <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-bold uppercase tracking-[0.2em] text-white/45 sm:text-[13px]">
             <span>05 — START A PROJECT</span>
             <span>LET&apos;S MAKE IT HAPPEN</span>
           </div>
 
           <div className="grid gap-10 pt-12 lg:grid-cols-[1fr_auto] lg:items-end lg:pt-20">
             <div>
-              <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+              <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
                 HAVE AN IDEA, A BRIEF OR A BUSINESS GOAL?
               </p>
 
@@ -674,7 +674,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="mt-16 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/15 pt-6 text-[9px] font-bold uppercase tracking-[0.15em] text-white/40 sm:text-[10px]">
+          <div className="mt-16 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/15 pt-6 text-[13px] font-bold uppercase tracking-[0.15em] text-white/40 sm:text-[13px]">
             <span>GRAPHICS DESIGN</span>
             <span>PRINTING</span>
             <span>VIDEO ANIMATION</span>

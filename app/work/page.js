@@ -112,7 +112,7 @@ function ProjectCard({ project }) {
 
             <div className="flex items-start justify-between gap-4 pt-5">
                 <div>
-                    <p className="text-[9px] font-bold uppercase tracking-[0.17em] text-[#df2929] sm:text-[10px]">
+                    <p className="text-[13px] font-bold uppercase tracking-[0.17em] text-[#df2929] sm:text-[13px]">
                         {project.number} / {project.category}
                     </p>
 
@@ -163,7 +163,7 @@ export default function WorkPage() {
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pb-24 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-7xl">
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[10px]">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[13px]">
                         <span>MEETSCRIPTS TECHNOLOGIES</span>
                         <span>02 — OUR WORK</span>
                     </div>
@@ -216,7 +216,7 @@ export default function WorkPage() {
                                     {number}
                                 </span>
 
-                                <span className="text-[9px] font-bold uppercase tracking-[0.13em] text-neutral-500 sm:text-[10px]">
+                                <span className="text-[13px] font-bold uppercase tracking-[0.13em] text-neutral-500 sm:text-[13px]">
                                     {label}
                                 </span>
                             </div>
@@ -233,7 +233,7 @@ export default function WorkPage() {
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 sm:py-10 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[10px]">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[13px]">
                         <span>FEATURED PROJECT</span>
                         <span>01 — SPOTLIGHT</span>
                     </div>
@@ -256,7 +256,7 @@ export default function WorkPage() {
                                 className="object-cover transition-transform duration-700 group-hover:scale-105"
                             />
 
-                            <span className="absolute left-5 top-5 bg-white px-4 py-2 text-[9px] font-bold uppercase tracking-[0.15em] text-[#111111]">
+                            <span className="absolute left-5 top-5 bg-white px-4 py-2 text-[13px] font-bold uppercase tracking-[0.15em] text-[#111111]">
                                 FEATURED / WEBSITE
                             </span>
 
@@ -268,7 +268,7 @@ export default function WorkPage() {
                         {/* INFO */}
                         <div className="flex flex-col justify-between p-7 sm:p-10 lg:p-12">
                             <div>
-                                <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#df2929]">
+                                <p className="text-[13px] font-bold uppercase tracking-[0.18em] text-[#df2929]">
                                     WEBSITE DESIGN & DEVELOPMENT
                                 </p>
 
@@ -291,7 +291,7 @@ export default function WorkPage() {
                                     {["Website", "Business", "Digital Presence"].map((tag) => (
                                         <span
                                             key={tag}
-                                            className="border border-neutral-200 px-3 py-2 text-[10px] font-medium text-neutral-500"
+                                            className="border border-neutral-200 px-3 py-2 text-[13px] font-medium text-neutral-500"
                                         >
                                             {tag}
                                         </span>
@@ -299,7 +299,7 @@ export default function WorkPage() {
                                 </div>
 
                                 <div className="mt-7 flex items-center justify-between">
-                                    <span className="text-[10px] font-bold uppercase tracking-[0.15em]">
+                                    <span className="text-[13px] font-bold uppercase tracking-[0.15em]">
                                         VISIT LIVE WEBSITE
                                     </span>
 
@@ -324,7 +324,7 @@ export default function WorkPage() {
 
                     <div className="flex flex-wrap items-end justify-between gap-6 border-b border-neutral-200 pb-7">
                         <div>
-                            <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-4 text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 02 — THE PORTFOLIO
                             </p>
 
@@ -333,7 +333,7 @@ export default function WorkPage() {
                             </h2>
                         </div>
 
-                        <span className="text-[10px] font-bold uppercase tracking-[0.15em] text-neutral-400">
+                        <span className="text-[13px] font-bold uppercase tracking-[0.15em] text-neutral-400">
                             A SELECTION OF OUR WORK
                         </span>
                     </div>
@@ -374,7 +374,7 @@ export default function WorkPage() {
             <section className="bg-[#df2929] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
 
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/25 pb-5 text-[9px] font-bold uppercase tracking-[0.2em] text-white/70 sm:text-[10px]">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/25 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-white/70 sm:text-[13px]">
                         <span>03 — WHAT WE CAN BUILD</span>
                         <span>FIVE CREATIVE DISCIPLINES</span>
                     </div>
@@ -429,7 +429,7 @@ export default function WorkPage() {
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-7xl">
 
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[9px] font-bold uppercase tracking-[0.2em] text-white/45 sm:text-[10px]">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-bold uppercase tracking-[0.2em] text-white/45 sm:text-[13px]">
                         <span>04 — YOUR PROJECT STARTS HERE</span>
                         <span>LET&apos;S MAKE IT MATTER</span>
                     </div>
@@ -437,7 +437,7 @@ export default function WorkPage() {
                     <div className="grid gap-10 pt-12 lg:grid-cols-[1fr_auto] lg:items-end lg:pt-20">
 
                         <div>
-                            <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 HAVE A PROJECT IN MIND?
                             </p>
 
