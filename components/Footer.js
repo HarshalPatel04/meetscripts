@@ -152,29 +152,6 @@ export default function Footer() {
                         RESERVED.
                     </p>
 
-                    <div className="flex flex-wrap items-center gap-5">
-                        <Link
-                            href="/"
-                            className="transition-colors hover:text-white"
-                        >
-                            HOME
-                        </Link>
-
-                        <Link
-                            href="/services"
-                            className="transition-colors hover:text-white"
-                        >
-                            SERVICES
-                        </Link>
-
-                        <Link
-                            href="/contact"
-                            className="transition-colors hover:text-white"
-                        >
-                            CONTACT
-                        </Link>
-                    </div>
-
                     <span>MADE WITH PURPOSE.</span>
                 </div>
             </div>

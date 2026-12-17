@@ -23,7 +23,7 @@ export default function ContactPage() {
         <main className="min-h-screen bg-white text-[#111111]">
             {/* HERO */}
             <section className="px-5 pb-16 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>CONTACT MEETSCRIPTS</span>
                         <span>LET&apos;S START A CONVERSATION</span>
@@ -54,7 +54,7 @@ export default function ContactPage() {
 
             {/* CONTACT CONTENT */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
-                <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+                <div className="mx-auto grid max-w-[1600px] gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
                     {/* CONTACT INFORMATION */}
                     <div className="flex flex-col justify-between">
                         <div>
@@ -276,7 +276,7 @@ export default function ContactPage() {
 
             {/* BOTTOM CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
-                <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 sm:flex-row sm:items-center">
+                <div className="mx-auto flex max-w-[1600px] flex-col justify-between gap-8 sm:flex-row sm:items-center">
                     <div>
                         <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/50">
                             NOT READY TO SEND AN ENQUIRY?

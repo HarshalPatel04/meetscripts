@@ -50,7 +50,7 @@ export default function GraphicsDesignPage() {
         <main className="min-h-screen overflow-hidden bg-white text-[#111111]">
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>OUR SERVICES / GRAPHICS DESIGN</span>
                         <span>01 — 05</span>
@@ -140,7 +140,7 @@ export default function GraphicsDesignPage() {
 
             {/* INTRO */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>01 — THE IMPORTANCE OF DESIGN</span>
                         <span>VISUAL COMMUNICATION</span>
@@ -172,7 +172,7 @@ export default function GraphicsDesignPage() {
 
             {/* OFFERINGS */}
             <section className="px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-end justify-between gap-5 border-b border-neutral-200 pb-7">
                         <div>
                             <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
@@ -218,7 +218,7 @@ export default function GraphicsDesignPage() {
 
             {/* CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
                     <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/50">
                         HAVE A BRAND OR PRODUCT IN MIND?
                     </p>

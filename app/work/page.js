@@ -161,7 +161,7 @@ export default function WorkPage() {
       ===================================================== */}
 
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pb-24 sm:pt-6 lg:px-12 lg:pb-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
 
                     <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[13px]">
                         <span>MEETSCRIPTS TECHNOLOGIES</span>
@@ -231,7 +231,7 @@ export default function WorkPage() {
       ===================================================== */}
 
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 sm:py-10 lg:px-12 lg:py-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
 
                     <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-neutral-400 sm:text-[13px]">
                         <span>FEATURED PROJECT</span>
@@ -320,7 +320,7 @@ export default function WorkPage() {
                 id="projects"
                 className="scroll-mt-10 px-5 py-10 sm:px-8 lg:px-12 lg:py-10"
             >
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
 
                     <div className="flex flex-wrap items-end justify-between gap-6 border-b border-neutral-200 pb-7">
                         <div>
@@ -372,7 +372,7 @@ export default function WorkPage() {
       ===================================================== */}
 
             <section className="bg-[#df2929] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
 
                     <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/25 pb-5 text-[13px] font-bold uppercase tracking-[0.2em] text-white/70 sm:text-[13px]">
                         <span>03 — WHAT WE CAN BUILD</span>
@@ -427,7 +427,7 @@ export default function WorkPage() {
       ===================================================== */}
 
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
 
                     <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-bold uppercase tracking-[0.2em] text-white/45 sm:text-[13px]">
                         <span>04 — YOUR PROJECT STARTS HERE</span>

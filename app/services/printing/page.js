@@ -49,7 +49,7 @@ export default function PrintingPage() {
         <main className="min-h-screen overflow-hidden bg-white text-[#111111]">
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>OUR SERVICES / PRINTING SOLUTIONS</span>
                         <span>02 — 05</span>
@@ -145,7 +145,7 @@ export default function PrintingPage() {
 
             {/* INTRO */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
                         <span>01 — WHY PRINT MATTERS</span>
                         <span>BEYOND THE SCREEN</span>
@@ -176,7 +176,7 @@ export default function PrintingPage() {
 
             {/* SERVICES */}
             <section className="px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-end justify-between gap-5 border-b border-neutral-200 pb-7">
                         <div>
                             <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
@@ -228,7 +228,7 @@ export default function PrintingPage() {
 
             {/* CUSTOM PRINT CTA */}
             <section className="bg-[#df2929] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
-                <div className="mx-auto max-w-7xl">
+                <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/25 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/70 sm:text-xs">
                         <span>HAVE SOMETHING SPECIFIC IN MIND?</span>
                         <span>LET&apos;S TALK PRINT</span>
