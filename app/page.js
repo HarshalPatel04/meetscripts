@@ -529,7 +529,7 @@ export default function Home() {
 
             <Link
               href="/contact"
-              className="inline-flex w-fit items-center gap-8 bg-[#111111] px-7 py-5 text-[10px] font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#df2929]"
+              className="inline-flex w-fit items-center gap-8 bg-[#111111] rounded-2xl px-7 py-5 text-[10px] font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#df2929]"
             >
               LET'S TALK
               <span className="text-xl">↗</span>

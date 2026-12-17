@@ -53,7 +53,7 @@ export default function Header() {
                 {/* DESKTOP CTA */}
                 <Link
                     href="/contact"
-                    className="hidden items-center gap-5 bg-[#df2929] px-5 py-3.5 text-[14px] font-bold uppercase tracking-[0.13em] text-white transition-colors hover:bg-[#111111] lg:inline-flex"
+                    className="hidden items-center gap-5 bg-[#df2929] rounded-xl px-5 py-3.5 text-[14px] font-bold uppercase tracking-[0.13em] text-white transition-colors hover:bg-[#111111] lg:inline-flex"
                 >
                     LET&apos;S TALK
                     <ArrowUpRight size={16} />
