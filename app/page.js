@@ -189,7 +189,7 @@ export default function Home() {
               </span>
             </h1>
 
-            <p className="mx-auto mt-9 max-w-xl text-md leading-relaxed text-neutral-500 sm:text-base lg:text-lg">
+            <p className="mx-auto mt-9 max-w-xl text-md leading-relaxed text-neutral-500 lg:text-lg">
               We turn business ideas into meaningful brand experiences
               through design, technology and creativity.
             </p>
@@ -217,7 +217,7 @@ export default function Home() {
           </div>
 
           {/* SMALL BOTTOM LINE */}
-          <div className="absolute bottom-0 left-5 right-5 flex items-center justify-between border-t border-neutral-200 pt-4 text-[9px] font-bold uppercase tracking-[0.16em] text-neutral-400 sm:left-8 sm:right-8 lg:left-12 lg:right-12">
+          <div className="absolute bottom-0 left-5 right-5 flex items-center justify-between border-t border-neutral-200 pt-4 text-sm font-bold uppercase tracking-[0.16em] text-neutral-400 sm:left-8 sm:right-8 lg:left-12 lg:right-12">
             <span>MEETSCRIPTS TECHNOLOGIES</span>
             <span>MADE WITH PURPOSE.</span>
           </div>
@@ -241,7 +241,7 @@ export default function Home() {
             </span>
           </h2>
 
-          <p className="max-w-md text-md leading-relaxed text-neutral-500 lg:justify-self-end sm:text-base">
+          <p className="max-w-md text-lg leading-relaxed text-neutral-500 lg:justify-self-end">
             We bring different creative disciplines together to help
             businesses build their identity, communicate their value
             and reach the right audience.
@@ -271,7 +271,7 @@ export default function Home() {
               </h2>
             </div>
 
-            <p className="max-w-sm text-md leading-relaxed text-neutral-500">
+            <p className="max-w-sm text-lg leading-relaxed text-neutral-500">
               Different creative skills, connected by one purpose:
               helping your business move forward.
             </p>
@@ -328,7 +328,7 @@ export default function Home() {
                 {/* DESCRIPTION */}
                 <div className="min-h-[145px] bg-white border-t border-[#df2929] px-5 py-6 sm:min-h-[165px] sm:px-7 lg:px-8">
 
-                  <h3 className="text-md font-bold uppercase leading-snug tracking-[-0.02em] sm:text-base">
+                  <h3 className="text-md font-bold uppercase leading-snug tracking-[-0.02em]">
                     {item.title}
                   </h3>
 
@@ -345,7 +345,7 @@ export default function Home() {
 
           {/* BOTTOM STATEMENT */}
           < div className="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-neutral-200 pt-5" >
-            <span className="text-[9px] font-bold uppercase tracking-[0.17em] text-neutral-400">
+            <span className="text-sm font-bold uppercase tracking-[0.17em] text-neutral-400">
               DESIGN · DIGITAL · PRINT · VIDEO · MARKETING
             </span>
 
@@ -460,7 +460,7 @@ export default function Home() {
                 {/* BOTTOM */}
                 <div className="flex items-center justify-between gap-3 border-t border-[#df2929] pt-4">
 
-                  <span className="text-[9px] font-bold uppercase tracking-[0.12em] text-neutral-400 sm:text-md">
+                  <span className="text-sm font-bold uppercase tracking-[0.12em] text-neutral-400 sm:text-md">
                     EXPLORE SERVICE
                   </span>
 
@@ -537,7 +537,7 @@ export default function Home() {
                 </div>
 
                 <div className="mt-5">
-                  <p className="text-[9px] font-bold uppercase tracking-[0.16em] text-[#df2929]">
+                  <p className="text-sm font-bold uppercase tracking-[0.16em] text-[#df2929]">
                     {project.number} / {project.category}
                   </p>
 
@@ -579,7 +579,7 @@ export default function Home() {
                 </span>
               </h2>
 
-              <p className="mt-6 max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
+              <p className="mt-6 max-w-lg text-md leading-relaxed text-neutral-500">
                 Tell us about your business, your idea or the
                 challenge you're trying to solve.
               </p>

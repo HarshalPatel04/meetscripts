@@ -280,7 +280,7 @@ export default function WorkPage() {
                                     <span className="text-[#df2929]">Built for growth.</span>
                                 </h2>
 
-                                <p className="mt-7 text-md leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="mt-7 text-md leading-relaxed text-neutral-500">
                                     A focused digital experience for a solar business, helping
                                     visitors explore its offerings and get in touch.
                                 </p>
@@ -386,7 +386,7 @@ export default function WorkPage() {
                             <span className="text-[#111111]">to the final result.</span>
                         </h2>
 
-                        <p className="max-w-md text-md leading-relaxed text-white/80 lg:justify-self-end sm:text-base">
+                        <p className="max-w-md text-md leading-relaxed text-white/80 lg:justify-self-end">
                             Different projects need different combinations of creativity,
                             technology and communication. Explore how our services work
                             together.

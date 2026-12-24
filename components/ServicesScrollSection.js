@@ -336,7 +336,7 @@ export default function ServicesScrollSection() {
                                 {/* DESKTOP DETAILS — KEEP EXISTING LAYOUT */}
                                 <div className="absolute left-5 right-5 top-[55%] hidden flex-col items-center text-center sm:flex sm:left-8 sm:right-8">
 
-                                    <p className="max-w-xl text-md leading-relaxed text-neutral-500 sm:text-base lg:text-lg">
+                                    <p className="max-w-xl text-md leading-relaxed text-neutral-500 lg:text-lg">
                                         {service.description}
                                     </p>
 

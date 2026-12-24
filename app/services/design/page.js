@@ -160,7 +160,7 @@ export default function GraphicsDesignPage() {
                                 your message easier to remember.
                             </p>
 
-                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500">
                                 We create visual assets that work together across print and
                                 digital channels, helping your business maintain a consistent
                                 and professional appearance.
@@ -203,7 +203,7 @@ export default function GraphicsDesignPage() {
                                     {item.title}
                                 </h3>
 
-                                <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="max-w-lg text-md leading-relaxed text-neutral-500">
                                     {item.description}
                                 </p>
 

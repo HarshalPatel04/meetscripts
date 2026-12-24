@@ -203,7 +203,7 @@ export default function VideoAnimationPage() {
                                 audience.
                             </p>
 
-                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500">
                                 We combine creative direction, production, editing and
                                 animation to create content around your communication goals
                                 and the platforms where your audience spends time.
@@ -252,7 +252,7 @@ export default function VideoAnimationPage() {
                                     </h3>
                                 </div>
 
-                                <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="max-w-lg text-md leading-relaxed text-neutral-500">
                                     {service.description}
                                 </p>
 
@@ -281,7 +281,7 @@ export default function VideoAnimationPage() {
                                 <span className="text-[#df2929]">to creation.</span>
                             </h2>
 
-                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500">
                                 Every project starts with a purpose. Our process keeps the
                                 creative direction aligned with what your business needs to
                                 communicate.
@@ -303,7 +303,7 @@ export default function VideoAnimationPage() {
                                             {step.title}
                                         </h3>
 
-                                        <p className="mt-2 max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
+                                        <p className="mt-2 max-w-lg text-md leading-relaxed text-neutral-500">
                                             {step.description}
                                         </p>
                                     </div>

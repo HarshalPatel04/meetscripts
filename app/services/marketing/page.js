@@ -185,7 +185,7 @@ export default function MarketingPage() {
                                 to reach and why they should choose your business.
                             </p>
 
-                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500">
                                 We bring together content, search visibility, advertising and
                                 creator collaborations to help your business communicate
                                 clearly across relevant digital channels.
@@ -234,7 +234,7 @@ export default function MarketingPage() {
                                     </h3>
                                 </div>
 
-                                <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="max-w-lg text-md leading-relaxed text-neutral-500">
                                     {service.description}
                                 </p>
 
@@ -263,7 +263,7 @@ export default function MarketingPage() {
                                 <span className="text-[#df2929]">with direction.</span>
                             </h2>
 
-                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500">
                                 Every business has different goals. We build our approach
                                 around your audience, your offering and the results you want
                                 to work towards.
@@ -285,7 +285,7 @@ export default function MarketingPage() {
                                             {item.title}
                                         </h3>
 
-                                        <p className="mt-2 max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
+                                        <p className="mt-2 max-w-lg text-md leading-relaxed text-neutral-500">
                                             {item.description}
                                         </p>
                                     </div>

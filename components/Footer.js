@@ -34,7 +34,7 @@ export default function Footer() {
                             </span>
                         </Link>
 
-                        <p className="mt-7 max-w-sm text-md leading-relaxed text-white/55 sm:text-base">
+                        <p className="mt-7 max-w-sm text-md leading-relaxed text-white/55">
                             A creative partner for businesses looking to build a stronger
                             brand, create meaningful experiences and grow their presence.
                         </p>

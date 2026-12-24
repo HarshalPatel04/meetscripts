@@ -182,7 +182,7 @@ export default function WebsitesPage() {
                                 it easy for visitors to contact you or buy from you.
                             </p>
 
-                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500">
                                 We focus on the right structure, clean design and practical
                                 functionality to create a website that supports your business
                                 goals.
@@ -275,7 +275,7 @@ export default function WebsitesPage() {
                                 website.
                             </h2>
 
-                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500">
                                 We think about the people using your website and what your
                                 business needs them to do.
                             </p>
@@ -296,7 +296,7 @@ export default function WebsitesPage() {
                                             {item.title}
                                         </h3>
 
-                                        <p className="mt-2 max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
+                                        <p className="mt-2 max-w-lg text-md leading-relaxed text-neutral-500">
                                             {item.description}
                                         </p>
                                     </div>

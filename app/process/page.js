@@ -240,7 +240,7 @@ export default function ProcessPage() {
                                 {/* DESCRIPTION AND DETAILS */}
                                 <div>
 
-                                    <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
+                                    <p className="max-w-lg text-md leading-relaxed text-neutral-500">
                                         {step.description}
                                     </p>
 
@@ -336,7 +336,7 @@ export default function ProcessPage() {
                                 make sure you always know what is happening next.
                             </p>
 
-                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500">
                                 From the first discussion to final delivery, we believe
                                 working together helps create a result that genuinely fits
                                 your business.
@@ -401,7 +401,7 @@ export default function ProcessPage() {
                             </span>
                         </h2>
 
-                        <p className="max-w-md text-md leading-relaxed text-white/50 sm:text-base lg:justify-self-end">
+                        <p className="max-w-md text-md leading-relaxed text-white/50 lg:justify-self-end">
                             We keep the way we work straightforward, with a focus on
                             understanding the requirement and making meaningful progress.
                         </p>

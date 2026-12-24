@@ -68,7 +68,7 @@ export default function ContactPage() {
                                 <span className="text-[#df2929]">a conversation.</span>
                             </h2>
 
-                            <p className="mt-6 max-w-md text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-6 max-w-md text-md leading-relaxed text-neutral-500">
                                 Not sure which service fits your requirement? That&apos;s
                                 okay. Start with your goal and we&apos;ll talk through the
                                 options.

@@ -164,7 +164,7 @@ export default function PrintingPage() {
                                 and lasting way.
                             </p>
 
-                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500">
                                 Whether you need visiting cards for meetings, brochures for
                                 presentations, pamphlets for promotions or banners for
                                 visibility, we help bring your requirements together.
@@ -213,7 +213,7 @@ export default function PrintingPage() {
                                     </h3>
                                 </div>
 
-                                <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="max-w-lg text-md leading-relaxed text-neutral-500">
                                     {service.description}
                                 </p>
 

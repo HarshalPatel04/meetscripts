@@ -186,7 +186,7 @@ export default function ServicesPage() {
                                             {service.title}
                                         </h3>
 
-                                        <p className="mt-4 max-w-md text-md leading-relaxed text-neutral-600 sm:text-base">
+                                        <p className="mt-4 max-w-md text-md leading-relaxed text-neutral-600">
                                             {service.description}
                                         </p>
                                     </div>

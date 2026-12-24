@@ -93,7 +93,7 @@ export default function AboutPage() {
                                 move forward.
                             </p>
 
-                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500">
                                 We work across different creative disciplines, helping
                                 businesses present themselves professionally, communicate
                                 their value and connect with their audience.
@@ -161,14 +161,14 @@ export default function AboutPage() {
                                 creative and digital solutions.
                             </p>
 
-                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500">
                                 Instead of treating design, printing, video, websites and
                                 marketing as completely separate activities, we bring them
                                 together under one creative partner. This helps keep your
                                 brand communication more connected and consistent.
                             </p>
 
-                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500">
                                 Whether you are starting a new business, introducing a
                                 product or strengthening an existing brand, we focus on
                                 understanding what you need and creating work that supports
@@ -216,7 +216,7 @@ export default function AboutPage() {
                                     {item.title}
                                 </h3>
 
-                                <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="max-w-lg text-md leading-relaxed text-neutral-500">
                                     {item.description}
                                 </p>
 
@@ -245,7 +245,7 @@ export default function AboutPage() {
                                 <span className="text-[#df2929]">has a purpose.</span>
                             </h2>
 
-                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500">
                                 These principles guide how we approach projects, solve
                                 problems and work with businesses.
                             </p>
@@ -298,7 +298,7 @@ export default function AboutPage() {
 
                                 <div>
                                     <h3 className="text-xl font-semibold">We listen</h3>
-                                    <p className="mt-2 text-md leading-relaxed text-neutral-500 sm:text-base">
+                                    <p className="mt-2 text-md leading-relaxed text-neutral-500">
                                         We understand your business, requirements and what you
                                         want to achieve.
                                     </p>
@@ -312,7 +312,7 @@ export default function AboutPage() {
 
                                 <div>
                                     <h3 className="text-xl font-semibold">We create</h3>
-                                    <p className="mt-2 text-md leading-relaxed text-neutral-500 sm:text-base">
+                                    <p className="mt-2 text-md leading-relaxed text-neutral-500">
                                         We plan the right direction and turn your requirements
                                         into creative solutions.
                                     </p>
@@ -326,7 +326,7 @@ export default function AboutPage() {
 
                                 <div>
                                     <h3 className="text-xl font-semibold">We deliver</h3>
-                                    <p className="mt-2 text-md leading-relaxed text-neutral-500 sm:text-base">
+                                    <p className="mt-2 text-md leading-relaxed text-neutral-500">
                                         We refine the work and deliver it with attention to the
                                         details that matter.
                                     </p>
