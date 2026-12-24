@@ -67,14 +67,14 @@ export default function AboutPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>ABOUT MEETSCRIPTS</span>
                         <span>CREATIVITY WITH PURPOSE</span>
                     </div>
 
                     <div className="grid gap-12 pt-14 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-16 lg:pt-20">
                         <div>
-                            <p className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-6 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 <span className="h-px w-8 bg-[#df2929]" />
                                 A CREATIVE PARTNER FOR YOUR BUSINESS
                             </p>
@@ -93,7 +93,7 @@ export default function AboutPage() {
                                 move forward.
                             </p>
 
-                            <p className="mt-5 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
                                 We work across different creative disciplines, helping
                                 businesses present themselves professionally, communicate
                                 their value and connect with their audience.
@@ -101,7 +101,7 @@ export default function AboutPage() {
 
                             <Link
                                 href="/contact"
-                                className="mt-8 inline-flex items-center gap-4 border-b border-[#111111] pb-2 text-xs font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
+                                className="mt-8 inline-flex items-center gap-4 border-b border-[#111111] pb-2 text-md font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
                             >
                                 LET&apos;S WORK TOGETHER
                                 <span className="text-xl">↗</span>
@@ -129,7 +129,7 @@ export default function AboutPage() {
                                 </h2>
                             </div>
 
-                            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-white/40">
+                            <span className="text-md font-semibold uppercase tracking-[0.2em] text-white/40">
                                 MEETSCRIPTS / ESTABLISH YOUR PRESENCE
                             </span>
                         </div>
@@ -140,7 +140,7 @@ export default function AboutPage() {
             {/* WHO WE ARE */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>01 — WHO WE ARE</span>
                         <span>BEHIND THE WORK</span>
                     </div>
@@ -161,14 +161,14 @@ export default function AboutPage() {
                                 creative and digital solutions.
                             </p>
 
-                            <p className="mt-5 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
                                 Instead of treating design, printing, video, websites and
                                 marketing as completely separate activities, we bring them
                                 together under one creative partner. This helps keep your
                                 brand communication more connected and consistent.
                             </p>
 
-                            <p className="mt-5 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
                                 Whether you are starting a new business, introducing a
                                 product or strengthening an existing brand, we focus on
                                 understanding what you need and creating work that supports
@@ -184,7 +184,7 @@ export default function AboutPage() {
                 <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-end justify-between gap-5 border-b border-neutral-200 pb-7">
                         <div>
-                            <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-4 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 02 — WHAT WE BRING TOGETHER
                             </p>
 
@@ -195,7 +195,7 @@ export default function AboutPage() {
 
                         <Link
                             href="/services"
-                            className="inline-flex items-center gap-3 border-b border-neutral-300 pb-2 text-xs font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
+                            className="inline-flex items-center gap-3 border-b border-neutral-300 pb-2 text-md font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
                         >
                             EXPLORE SERVICES
                             <span className="text-lg">↗</span>
@@ -208,7 +208,7 @@ export default function AboutPage() {
                                 key={item.number}
                                 className="group grid gap-3 py-7 transition-colors hover:bg-neutral-50 sm:grid-cols-[70px_0.8fr_1.2fr_40px] sm:items-center sm:gap-6 sm:px-4"
                             >
-                                <span className="text-sm font-bold text-[#df2929]">
+                                <span className="text-md font-bold text-[#df2929]">
                                     {item.number}
                                 </span>
 
@@ -216,7 +216,7 @@ export default function AboutPage() {
                                     {item.title}
                                 </h3>
 
-                                <p className="max-w-lg text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
                                     {item.description}
                                 </p>
 
@@ -232,7 +232,7 @@ export default function AboutPage() {
             {/* VALUES */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>03 — HOW WE THINK</span>
                         <span>THE WAY WE APPROACH OUR WORK</span>
                     </div>
@@ -245,7 +245,7 @@ export default function AboutPage() {
                                 <span className="text-[#df2929]">has a purpose.</span>
                             </h2>
 
-                            <p className="mt-6 max-w-sm text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500 sm:text-base">
                                 These principles guide how we approach projects, solve
                                 problems and work with businesses.
                             </p>
@@ -257,7 +257,7 @@ export default function AboutPage() {
                                     key={value.number}
                                     className="border-t border-neutral-200 py-7"
                                 >
-                                    <span className="text-xs font-bold text-[#df2929]">
+                                    <span className="text-md font-bold text-[#df2929]">
                                         {value.number}
                                     </span>
 
@@ -265,7 +265,7 @@ export default function AboutPage() {
                                         {value.title}
                                     </h3>
 
-                                    <p className="mt-3 text-sm leading-relaxed text-neutral-500">
+                                    <p className="mt-3 text-md leading-relaxed text-neutral-500">
                                         {value.description}
                                     </p>
                                 </article>
@@ -278,7 +278,7 @@ export default function AboutPage() {
             {/* HOW WE WORK */}
             <section className="px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>04 — WORKING TOGETHER</span>
                         <span>A CLEARER WAY FORWARD</span>
                     </div>
@@ -292,13 +292,13 @@ export default function AboutPage() {
 
                         <div className="space-y-8">
                             <div className="flex gap-5">
-                                <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#df2929] text-sm font-bold text-white">
+                                <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#df2929] text-md font-bold text-white">
                                     01
                                 </span>
 
                                 <div>
                                     <h3 className="text-xl font-semibold">We listen</h3>
-                                    <p className="mt-2 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                    <p className="mt-2 text-md leading-relaxed text-neutral-500 sm:text-base">
                                         We understand your business, requirements and what you
                                         want to achieve.
                                     </p>
@@ -306,13 +306,13 @@ export default function AboutPage() {
                             </div>
 
                             <div className="flex gap-5">
-                                <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#111111] text-sm font-bold text-white">
+                                <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#111111] text-md font-bold text-white">
                                     02
                                 </span>
 
                                 <div>
                                     <h3 className="text-xl font-semibold">We create</h3>
-                                    <p className="mt-2 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                    <p className="mt-2 text-md leading-relaxed text-neutral-500 sm:text-base">
                                         We plan the right direction and turn your requirements
                                         into creative solutions.
                                     </p>
@@ -320,13 +320,13 @@ export default function AboutPage() {
                             </div>
 
                             <div className="flex gap-5">
-                                <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#111111] text-sm font-bold text-white">
+                                <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#111111] text-md font-bold text-white">
                                     03
                                 </span>
 
                                 <div>
                                     <h3 className="text-xl font-semibold">We deliver</h3>
-                                    <p className="mt-2 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                    <p className="mt-2 text-md leading-relaxed text-neutral-500 sm:text-base">
                                         We refine the work and deliver it with attention to the
                                         details that matter.
                                     </p>
@@ -335,7 +335,7 @@ export default function AboutPage() {
 
                             <Link
                                 href="/process"
-                                className="inline-flex items-center gap-4 border-b border-[#111111] pb-2 text-xs font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
+                                className="inline-flex items-center gap-4 border-b border-[#111111] pb-2 text-md font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
                             >
                                 EXPLORE OUR PROCESS
                                 <span className="text-xl">↗</span>
@@ -348,7 +348,7 @@ export default function AboutPage() {
             {/* CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-md">
                         <span>THIS COULD BE THE START OF SOMETHING GOOD</span>
                         <span>MEETSCRIPTS TECHNOLOGIES</span>
                     </div>
@@ -369,7 +369,7 @@ export default function AboutPage() {
 
                         <Link
                             href="/contact"
-                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
+                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
                         >
                             GET IN TOUCH
                             <span className="text-xl">↗</span>

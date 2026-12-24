@@ -50,14 +50,14 @@ export default function PrintingPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>OUR SERVICES / PRINTING SOLUTIONS</span>
                         <span>02 — 05</span>
                     </div>
 
                     <div className="grid items-center gap-14 pt-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20 lg:pt-20">
                         <div>
-                            <p className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-6 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 <span className="h-px w-8 bg-[#df2929]" />
                                 BRING YOUR BRAND TO LIFE
                             </p>
@@ -76,7 +76,7 @@ export default function PrintingPage() {
 
                             <Link
                                 href="/contact"
-                                className="mt-9 inline-flex items-center gap-8 bg-[#df2929] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
+                                className="mt-9 inline-flex items-center gap-8 bg-[#df2929] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
                             >
                                 DISCUSS YOUR PRINT REQUIREMENT
                                 <span className="text-xl">↗</span>
@@ -130,10 +130,10 @@ export default function PrintingPage() {
                         {["Business Materials", "Promotional Prints", "Custom Requirements"].map(
                             (item, index) => (
                                 <div key={item} className="flex items-center gap-3">
-                                    <span className="text-xs font-bold text-[#df2929]">
+                                    <span className="text-md font-bold text-[#df2929]">
                                         0{index + 1}
                                     </span>
-                                    <span className="text-xs font-semibold uppercase tracking-wider text-neutral-600">
+                                    <span className="text-md font-semibold uppercase tracking-wider text-neutral-600">
                                         {item}
                                     </span>
                                 </div>
@@ -146,7 +146,7 @@ export default function PrintingPage() {
             {/* INTRO */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>01 — WHY PRINT MATTERS</span>
                         <span>BEYOND THE SCREEN</span>
                     </div>
@@ -164,7 +164,7 @@ export default function PrintingPage() {
                                 and lasting way.
                             </p>
 
-                            <p className="mt-5 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
                                 Whether you need visiting cards for meetings, brochures for
                                 presentations, pamphlets for promotions or banners for
                                 visibility, we help bring your requirements together.
@@ -179,7 +179,7 @@ export default function PrintingPage() {
                 <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-end justify-between gap-5 border-b border-neutral-200 pb-7">
                         <div>
-                            <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-4 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 WHAT WE OFFER
                             </p>
 
@@ -188,7 +188,7 @@ export default function PrintingPage() {
                             </h2>
                         </div>
 
-                        <span className="text-xs font-semibold uppercase tracking-wider text-neutral-400">
+                        <span className="text-md font-semibold uppercase tracking-wider text-neutral-400">
                             05 SERVICES
                         </span>
                     </div>
@@ -199,7 +199,7 @@ export default function PrintingPage() {
                                 key={service.number}
                                 className="group grid gap-5 py-9 transition-colors hover:bg-neutral-50 sm:grid-cols-[70px_0.9fr_1.1fr_40px] sm:items-center sm:gap-6 sm:px-4"
                             >
-                                <span className="text-sm font-semibold text-[#df2929]">
+                                <span className="text-md font-semibold text-[#df2929]">
                                     {service.number}
                                 </span>
 
@@ -213,7 +213,7 @@ export default function PrintingPage() {
                                     </h3>
                                 </div>
 
-                                <p className="max-w-lg text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
                                     {service.description}
                                 </p>
 
@@ -229,7 +229,7 @@ export default function PrintingPage() {
             {/* CUSTOM PRINT CTA */}
             <section className="bg-[#df2929] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/25 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/70 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/25 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/70 sm:text-md">
                         <span>HAVE SOMETHING SPECIFIC IN MIND?</span>
                         <span>LET&apos;S TALK PRINT</span>
                     </div>
@@ -252,7 +252,7 @@ export default function PrintingPage() {
 
                         <Link
                             href="/contact"
-                            className="inline-flex w-fit items-center gap-8 bg-[#111111] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
+                            className="inline-flex w-fit items-center gap-8 bg-[#111111] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
                         >
                             GET A PRINT QUOTE
                             <span className="text-xl">↗</span>

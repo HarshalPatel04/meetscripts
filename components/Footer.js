@@ -34,14 +34,14 @@ export default function Footer() {
                             </span>
                         </Link>
 
-                        <p className="mt-7 max-w-sm text-sm leading-relaxed text-white/55 sm:text-base">
+                        <p className="mt-7 max-w-sm text-md leading-relaxed text-white/55 sm:text-base">
                             A creative partner for businesses looking to build a stronger
                             brand, create meaningful experiences and grow their presence.
                         </p>
 
                         <Link
                             href="/contact"
-                            className="mt-8 inline-flex items-center gap-5 border-b border-[#df2929] pb-2 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:text-[#df2929]"
+                            className="mt-8 inline-flex items-center gap-5 border-b border-[#df2929] pb-2 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:text-[#df2929]"
                         >
                             LET&apos;S CREATE SOMETHING
                             <ArrowUpRight size={17} />
@@ -62,7 +62,7 @@ export default function Footer() {
                                         className="group inline-flex items-center gap-2 text-md text-white/70 transition-colors hover:text-[#df2929]"
                                     >
                                         {service.label}
-                                        <span className="text-xs opacity-0 transition-all group-hover:translate-x-1 group-hover:opacity-100">
+                                        <span className="text-md opacity-0 transition-all group-hover:translate-x-1 group-hover:opacity-100">
                                             ↗
                                         </span>
                                     </Link>
@@ -85,7 +85,7 @@ export default function Footer() {
                                         className="group inline-flex items-center gap-2 text-md text-white/70 transition-colors hover:text-[#df2929]"
                                     >
                                         {item.label}
-                                        <span className="text-xs opacity-0 transition-all group-hover:translate-x-1 group-hover:opacity-100">
+                                        <span className="text-md opacity-0 transition-all group-hover:translate-x-1 group-hover:opacity-100">
                                             ↗
                                         </span>
                                     </Link>

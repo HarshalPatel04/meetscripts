@@ -252,7 +252,7 @@ export default function ServicesScrollSection() {
                 {/* HEADER */}
                 <div className="absolute left-5 right-5 top-6 z-[100] flex items-start justify-between sm:left-8 sm:right-8 lg:left-12 lg:right-12">
                     <div>
-                        <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929] sm:text-xs">
+                        <p className="text-[13px] font-bold uppercase tracking-[0.2em] text-[#df2929] sm:text-md">
                             WHAT WE DO
                         </p>
 
@@ -316,7 +316,7 @@ export default function ServicesScrollSection() {
                                 {/* SERVICE TITLE ABOVE ARC */}
                                 <div className="absolute left-4 right-4 top-[13%] text-center sm:left-8 sm:right-8 sm:top-[20%]">
 
-                                    <p className="mb-4 text-[13px] font-bold uppercase tracking-[0.3em] text-[#df2929] sm:text-xs">
+                                    <p className="mb-4 text-[13px] font-bold uppercase tracking-[0.3em] text-[#df2929] sm:text-md">
                                         SERVICE {service.number}
                                     </p>
 
@@ -328,7 +328,7 @@ export default function ServicesScrollSection() {
 
                                 {/* MOBILE DESCRIPTION — ABOVE THE OVAL */}
                                 <div className="absolute left-5 right-5 top-[25%] flex justify-center text-center sm:hidden">
-                                    <p className="max-w-[360px] text-xs leading-relaxed text-neutral-500">
+                                    <p className="max-w-[360px] text-md leading-relaxed text-neutral-500">
                                         {service.description}
                                     </p>
                                 </div>
@@ -336,7 +336,7 @@ export default function ServicesScrollSection() {
                                 {/* DESKTOP DETAILS — KEEP EXISTING LAYOUT */}
                                 <div className="absolute left-5 right-5 top-[55%] hidden flex-col items-center text-center sm:flex sm:left-8 sm:right-8">
 
-                                    <p className="max-w-xl text-sm leading-relaxed text-neutral-500 sm:text-base lg:text-lg">
+                                    <p className="max-w-xl text-md leading-relaxed text-neutral-500 sm:text-base lg:text-lg">
                                         {service.description}
                                     </p>
 
@@ -344,7 +344,7 @@ export default function ServicesScrollSection() {
                                         {service.categories.map((category) => (
                                             <span
                                                 key={category}
-                                                className="flex items-center gap-2 text-xs font-medium text-neutral-600 sm:text-sm"
+                                                className="flex items-center gap-2 text-md font-medium text-neutral-600 sm:text-md"
                                             >
                                                 <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#df2929]" />
                                                 {category}
@@ -355,7 +355,7 @@ export default function ServicesScrollSection() {
                                     <Link
                                         href={service.href}
                                         tabIndex={isActive ? 0 : -1}
-                                        className="mt-8 inline-flex items-center gap-4 border-b border-[#df2929] pb-2 text-[13px] font-bold uppercase tracking-[0.18em] text-[#df2929] transition-colors hover:border-[#111111] hover:text-[#111111] sm:text-xs"
+                                        className="mt-8 inline-flex items-center gap-4 border-b border-[#df2929] pb-2 text-[13px] font-bold uppercase tracking-[0.18em] text-[#df2929] transition-colors hover:border-[#111111] hover:text-[#111111] sm:text-md"
                                     >
                                         EXPLORE SERVICE
                                         <span className="text-lg">↗</span>
@@ -405,7 +405,7 @@ export default function ServicesScrollSection() {
                             </span>
                         </div>
 
-                        <div className="flex items-center gap-2 text-xs font-bold tabular-nums">
+                        <div className="flex items-center gap-2 text-md font-bold tabular-nums">
                             <span className="text-[#df2929]">
                                 0{activeIndex + 1}
                             </span>

@@ -120,7 +120,7 @@ function ProjectCard({ project }) {
                         {project.title}
                     </h3>
 
-                    <p className="mt-3 max-w-md text-sm leading-relaxed text-neutral-500">
+                    <p className="mt-3 max-w-md text-md leading-relaxed text-neutral-500">
                         {project.description}
                     </p>
                 </div>
@@ -171,7 +171,7 @@ export default function WorkPage() {
                     <div className="grid gap-10 pt-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-16 lg:pt-20">
 
                         <div>
-                            <p className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-6 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 <span className="h-px w-8 bg-[#df2929]" />
                                 SELECTED WORK
                             </p>
@@ -194,7 +194,7 @@ export default function WorkPage() {
 
                             <a
                                 href="#projects"
-                                className="mt-8 inline-flex items-center gap-4 border-b border-[#111111] pb-2 text-xs font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
+                                className="mt-8 inline-flex items-center gap-4 border-b border-[#111111] pb-2 text-md font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
                             >
                                 EXPLORE OUR PROJECTS
                                 <span className="text-xl">↓</span>
@@ -212,7 +212,7 @@ export default function WorkPage() {
                             ["04", "Business solutions"],
                         ].map(([number, label]) => (
                             <div key={number} className="flex items-center gap-3">
-                                <span className="text-xs font-bold text-[#df2929]">
+                                <span className="text-md font-bold text-[#df2929]">
                                     {number}
                                 </span>
 
@@ -280,7 +280,7 @@ export default function WorkPage() {
                                     <span className="text-[#df2929]">Built for growth.</span>
                                 </h2>
 
-                                <p className="mt-7 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="mt-7 text-md leading-relaxed text-neutral-500 sm:text-base">
                                     A focused digital experience for a solar business, helping
                                     visitors explore its offerings and get in touch.
                                 </p>
@@ -350,14 +350,14 @@ export default function WorkPage() {
                     </div>
 
                     <div className="mt-16 flex flex-col items-start justify-between gap-5 border-t border-neutral-200 pt-8 sm:flex-row sm:items-center">
-                        <p className="max-w-md text-sm leading-relaxed text-neutral-500">
+                        <p className="max-w-md text-md leading-relaxed text-neutral-500">
                             Each project is an opportunity to explore new ideas and create
                             something useful for a business.
                         </p>
 
                         <Link
                             href="/contact"
-                            className="inline-flex items-center gap-5 bg-[#111111] px-6 py-4 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#df2929]"
+                            className="inline-flex items-center gap-5 bg-[#111111] px-6 py-4 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#df2929]"
                         >
                             START YOUR PROJECT
                             <span className="text-xl">↗</span>
@@ -386,7 +386,7 @@ export default function WorkPage() {
                             <span className="text-[#111111]">to the final result.</span>
                         </h2>
 
-                        <p className="max-w-md text-sm leading-relaxed text-white/80 lg:justify-self-end sm:text-base">
+                        <p className="max-w-md text-md leading-relaxed text-white/80 lg:justify-self-end sm:text-base">
                             Different projects need different combinations of creativity,
                             technology and communication. Explore how our services work
                             together.
@@ -400,7 +400,7 @@ export default function WorkPage() {
                                 key={item.number}
                                 className="group grid gap-3 py-7 transition-colors hover:bg-white/[0.08] sm:grid-cols-[70px_0.8fr_1.2fr_40px] sm:items-center sm:gap-6 sm:px-4"
                             >
-                                <span className="text-xs font-bold text-white/60">
+                                <span className="text-md font-bold text-white/60">
                                     {item.number}
                                 </span>
 
@@ -408,7 +408,7 @@ export default function WorkPage() {
                                     {item.title}
                                 </h3>
 
-                                <p className="text-xs leading-relaxed text-white/75 sm:text-sm">
+                                <p className="text-md leading-relaxed text-white/75 sm:text-md">
                                     {item.items}
                                 </p>
 
@@ -455,7 +455,7 @@ export default function WorkPage() {
 
                         <Link
                             href="/contact"
-                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
+                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
                         >
                             START A PROJECT
                             <span className="text-xl">↗</span>

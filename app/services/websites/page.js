@@ -57,14 +57,14 @@ export default function WebsitesPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>OUR SERVICES / WEBSITE</span>
                         <span>04 — 05</span>
                     </div>
 
                     <div className="grid items-center gap-14 pt-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20 lg:pt-20">
                         <div>
-                            <p className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-6 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 <span className="h-px w-8 bg-[#df2929]" />
                                 YOUR BUSINESS DESERVES A BETTER WEBSITE
                             </p>
@@ -83,7 +83,7 @@ export default function WebsitesPage() {
 
                             <Link
                                 href="/contact"
-                                className="mt-9 inline-flex items-center gap-8 bg-[#df2929] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
+                                className="mt-9 inline-flex items-center gap-8 bg-[#df2929] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
                             >
                                 DISCUSS YOUR WEBSITE
                                 <span className="text-xl">↗</span>
@@ -146,11 +146,11 @@ export default function WebsitesPage() {
                         {["Business Websites", "Custom Platforms", "Online Stores"].map(
                             (item, index) => (
                                 <div key={item} className="flex items-center gap-3">
-                                    <span className="text-xs font-bold text-[#df2929]">
+                                    <span className="text-md font-bold text-[#df2929]">
                                         0{index + 1}
                                     </span>
 
-                                    <span className="text-xs font-semibold uppercase tracking-wider text-neutral-600">
+                                    <span className="text-md font-semibold uppercase tracking-wider text-neutral-600">
                                         {item}
                                     </span>
                                 </div>
@@ -163,7 +163,7 @@ export default function WebsitesPage() {
             {/* INTRO */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>01 — USEFUL BY DESIGN</span>
                         <span>WEBSITE DEVELOPMENT</span>
                     </div>
@@ -182,7 +182,7 @@ export default function WebsitesPage() {
                                 it easy for visitors to contact you or buy from you.
                             </p>
 
-                            <p className="mt-5 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
                                 We focus on the right structure, clean design and practical
                                 functionality to create a website that supports your business
                                 goals.
@@ -197,7 +197,7 @@ export default function WebsitesPage() {
                 <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-end justify-between gap-5 border-b border-neutral-200 pb-7">
                         <div>
-                            <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-4 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 OUR CAPABILITIES
                             </p>
 
@@ -206,7 +206,7 @@ export default function WebsitesPage() {
                             </h2>
                         </div>
 
-                        <span className="text-xs font-semibold uppercase tracking-wider text-neutral-400">
+                        <span className="text-md font-semibold uppercase tracking-wider text-neutral-400">
                             03 WEBSITE TYPES
                         </span>
                     </div>
@@ -218,7 +218,7 @@ export default function WebsitesPage() {
                                 className="group flex flex-col border border-neutral-200 bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:border-[#df2929]/50 hover:shadow-xl hover:shadow-black/[0.04] sm:p-9"
                             >
                                 <div className="flex items-center justify-between">
-                                    <span className="text-sm font-bold text-[#df2929]">
+                                    <span className="text-md font-bold text-[#df2929]">
                                         {item.number}
                                     </span>
 
@@ -231,7 +231,7 @@ export default function WebsitesPage() {
                                     {item.title}
                                 </h3>
 
-                                <p className="mt-4 min-h-20 text-sm leading-relaxed text-neutral-500">
+                                <p className="mt-4 min-h-20 text-md leading-relaxed text-neutral-500">
                                     {item.description}
                                 </p>
 
@@ -244,7 +244,7 @@ export default function WebsitesPage() {
                                         {item.features.map((feature) => (
                                             <li
                                                 key={feature}
-                                                className="flex items-center gap-3 text-sm text-neutral-600"
+                                                className="flex items-center gap-3 text-md text-neutral-600"
                                             >
                                                 <span className="h-1.5 w-1.5 bg-[#df2929]" />
                                                 {feature}
@@ -263,7 +263,7 @@ export default function WebsitesPage() {
                 <div className="mx-auto max-w-[1600px]">
                     <div className="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
                         <div>
-                            <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-5 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 02 — OUR APPROACH
                             </p>
 
@@ -275,7 +275,7 @@ export default function WebsitesPage() {
                                 website.
                             </h2>
 
-                            <p className="mt-6 max-w-sm text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500 sm:text-base">
                                 We think about the people using your website and what your
                                 business needs them to do.
                             </p>
@@ -287,7 +287,7 @@ export default function WebsitesPage() {
                                     key={item.number}
                                     className="grid gap-3 py-7 sm:grid-cols-[60px_1fr] sm:gap-5"
                                 >
-                                    <span className="text-sm font-bold text-[#df2929]">
+                                    <span className="text-md font-bold text-[#df2929]">
                                         {item.number}
                                     </span>
 
@@ -296,7 +296,7 @@ export default function WebsitesPage() {
                                             {item.title}
                                         </h3>
 
-                                        <p className="mt-2 max-w-lg text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                        <p className="mt-2 max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
                                             {item.description}
                                         </p>
                                     </div>
@@ -310,7 +310,7 @@ export default function WebsitesPage() {
             {/* CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-md">
                         <span>READY TO BUILD YOUR ONLINE PRESENCE?</span>
                         <span>LET&apos;S GET STARTED</span>
                     </div>
@@ -333,7 +333,7 @@ export default function WebsitesPage() {
 
                         <Link
                             href="/contact"
-                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
+                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
                         >
                             START A WEBSITE PROJECT
                             <span className="text-xl">↗</span>

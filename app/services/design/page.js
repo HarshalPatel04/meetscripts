@@ -51,14 +51,14 @@ export default function GraphicsDesignPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>OUR SERVICES / GRAPHICS DESIGN</span>
                         <span>01 — 05</span>
                     </div>
 
                     <div className="grid items-center gap-14 pt-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20 lg:pt-20">
                         <div>
-                            <p className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-6 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 <span className="h-px w-8 bg-[#df2929]" />
                                 MAKE YOUR BRAND RECOGNISABLE
                             </p>
@@ -79,7 +79,7 @@ export default function GraphicsDesignPage() {
 
                             <Link
                                 href="/contact"
-                                className="mt-9 inline-flex items-center gap-8 bg-[#df2929] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
+                                className="mt-9 inline-flex items-center gap-8 bg-[#df2929] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
                             >
                                 START A DESIGN PROJECT
                                 <span className="text-xl">↗</span>
@@ -126,10 +126,10 @@ export default function GraphicsDesignPage() {
                             "Marketing Creatives",
                         ].map((item, index) => (
                             <div key={item} className="flex items-center gap-3">
-                                <span className="text-xs font-bold text-[#df2929]">
+                                <span className="text-md font-bold text-[#df2929]">
                                     0{index + 1}
                                 </span>
-                                <span className="text-xs font-semibold uppercase tracking-wider text-neutral-600">
+                                <span className="text-md font-semibold uppercase tracking-wider text-neutral-600">
                                     {item}
                                 </span>
                             </div>
@@ -141,7 +141,7 @@ export default function GraphicsDesignPage() {
             {/* INTRO */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>01 — THE IMPORTANCE OF DESIGN</span>
                         <span>VISUAL COMMUNICATION</span>
                     </div>
@@ -160,7 +160,7 @@ export default function GraphicsDesignPage() {
                                 your message easier to remember.
                             </p>
 
-                            <p className="mt-5 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
                                 We create visual assets that work together across print and
                                 digital channels, helping your business maintain a consistent
                                 and professional appearance.
@@ -175,7 +175,7 @@ export default function GraphicsDesignPage() {
                 <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-end justify-between gap-5 border-b border-neutral-200 pb-7">
                         <div>
-                            <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-4 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 OUR CAPABILITIES
                             </p>
 
@@ -184,7 +184,7 @@ export default function GraphicsDesignPage() {
                             </h2>
                         </div>
 
-                        <span className="text-xs font-semibold uppercase tracking-wider text-neutral-400">
+                        <span className="text-md font-semibold uppercase tracking-wider text-neutral-400">
                             06 SERVICES
                         </span>
                     </div>
@@ -195,7 +195,7 @@ export default function GraphicsDesignPage() {
                                 key={item.number}
                                 className="group grid gap-4 py-8 transition-colors hover:bg-neutral-50 sm:grid-cols-[70px_0.8fr_1.2fr_40px] sm:items-center sm:gap-6 sm:px-4"
                             >
-                                <span className="text-sm font-semibold text-[#df2929]">
+                                <span className="text-md font-semibold text-[#df2929]">
                                     {item.number}
                                 </span>
 
@@ -203,7 +203,7 @@ export default function GraphicsDesignPage() {
                                     {item.title}
                                 </h3>
 
-                                <p className="max-w-lg text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
                                     {item.description}
                                 </p>
 
@@ -219,7 +219,7 @@ export default function GraphicsDesignPage() {
             {/* CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/50">
+                    <p className="text-md font-bold uppercase tracking-[0.2em] text-white/50">
                         HAVE A BRAND OR PRODUCT IN MIND?
                     </p>
 
@@ -241,7 +241,7 @@ export default function GraphicsDesignPage() {
 
                         <Link
                             href="/contact"
-                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
+                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
                         >
                             TALK TO OUR DESIGN TEAM
                             <span className="text-xl">↗</span>

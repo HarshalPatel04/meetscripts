@@ -85,14 +85,14 @@ export default function VideoAnimationPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>OUR SERVICES / VIDEO ANIMATION</span>
                         <span>03 — 05</span>
                     </div>
 
                     <div className="grid items-center gap-14 pt-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20 lg:pt-20">
                         <div>
-                            <p className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-6 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 <span className="h-px w-8 bg-[#df2929]" />
                                 STORIES THAT MOVE PEOPLE
                             </p>
@@ -113,7 +113,7 @@ export default function VideoAnimationPage() {
 
                             <Link
                                 href="/contact"
-                                className="mt-9 inline-flex items-center gap-8 bg-[#df2929] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
+                                className="mt-9 inline-flex items-center gap-8 bg-[#df2929] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
                             >
                                 START A VIDEO PROJECT
                                 <span className="text-xl">↗</span>
@@ -165,11 +165,11 @@ export default function VideoAnimationPage() {
                         {["Video Production", "Animation", "Content Creation"].map(
                             (item, index) => (
                                 <div key={item} className="flex items-center gap-3">
-                                    <span className="text-xs font-bold text-[#df2929]">
+                                    <span className="text-md font-bold text-[#df2929]">
                                         0{index + 1}
                                     </span>
 
-                                    <span className="text-xs font-semibold uppercase tracking-wider text-neutral-600">
+                                    <span className="text-md font-semibold uppercase tracking-wider text-neutral-600">
                                         {item}
                                     </span>
                                 </div>
@@ -182,7 +182,7 @@ export default function VideoAnimationPage() {
             {/* INTRO */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>01 — VISUAL COMMUNICATION</span>
                         <span>MORE THAN JUST VIDEO</span>
                     </div>
@@ -203,7 +203,7 @@ export default function VideoAnimationPage() {
                                 audience.
                             </p>
 
-                            <p className="mt-5 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
                                 We combine creative direction, production, editing and
                                 animation to create content around your communication goals
                                 and the platforms where your audience spends time.
@@ -218,7 +218,7 @@ export default function VideoAnimationPage() {
                 <div className="mx-auto max-w-[1600px]">
                     <div className="flex flex-wrap items-end justify-between gap-5 border-b border-neutral-200 pb-7">
                         <div>
-                            <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-4 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 OUR CAPABILITIES
                             </p>
 
@@ -227,7 +227,7 @@ export default function VideoAnimationPage() {
                             </h2>
                         </div>
 
-                        <span className="text-xs font-semibold uppercase tracking-wider text-neutral-400">
+                        <span className="text-md font-semibold uppercase tracking-wider text-neutral-400">
                             07 SERVICES
                         </span>
                     </div>
@@ -238,7 +238,7 @@ export default function VideoAnimationPage() {
                                 key={service.number}
                                 className="group grid gap-5 py-8 transition-colors hover:bg-neutral-50 sm:grid-cols-[70px_0.9fr_1.1fr_40px] sm:items-center sm:gap-6 sm:px-4"
                             >
-                                <span className="text-sm font-semibold text-[#df2929]">
+                                <span className="text-md font-semibold text-[#df2929]">
                                     {service.number}
                                 </span>
 
@@ -252,7 +252,7 @@ export default function VideoAnimationPage() {
                                     </h3>
                                 </div>
 
-                                <p className="max-w-lg text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
                                     {service.description}
                                 </p>
 
@@ -268,7 +268,7 @@ export default function VideoAnimationPage() {
             {/* PROCESS */}
             <section className="bg-neutral-50 px-5 py-10 sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>02 — OUR APPROACH</span>
                         <span>IDEA TO FINAL FRAME</span>
                     </div>
@@ -281,7 +281,7 @@ export default function VideoAnimationPage() {
                                 <span className="text-[#df2929]">to creation.</span>
                             </h2>
 
-                            <p className="mt-6 max-w-sm text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-6 max-w-sm text-md leading-relaxed text-neutral-500 sm:text-base">
                                 Every project starts with a purpose. Our process keeps the
                                 creative direction aligned with what your business needs to
                                 communicate.
@@ -294,7 +294,7 @@ export default function VideoAnimationPage() {
                                     key={step.number}
                                     className="grid gap-3 py-7 sm:grid-cols-[60px_1fr] sm:gap-5"
                                 >
-                                    <span className="text-sm font-bold text-[#df2929]">
+                                    <span className="text-md font-bold text-[#df2929]">
                                         {step.number}
                                     </span>
 
@@ -303,7 +303,7 @@ export default function VideoAnimationPage() {
                                             {step.title}
                                         </h3>
 
-                                        <p className="mt-2 max-w-lg text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                        <p className="mt-2 max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
                                             {step.description}
                                         </p>
                                     </div>
@@ -317,7 +317,7 @@ export default function VideoAnimationPage() {
             {/* CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-md">
                         <span>HAVE A STORY TO TELL?</span>
                         <span>LET&apos;S CREATE IT</span>
                     </div>
@@ -340,7 +340,7 @@ export default function VideoAnimationPage() {
 
                         <Link
                             href="/contact"
-                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
+                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
                         >
                             DISCUSS YOUR IDEA
                             <span className="text-xl">↗</span>

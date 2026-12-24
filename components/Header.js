@@ -101,7 +101,7 @@ export default function Header() {
                         href="/contact"
                         onClick={closeMenu}
                         tabIndex={menuOpen ? 0 : -1}
-                        className="mt-6 flex items-center justify-between bg-[#df2929] px-5 py-4 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
+                        className="mt-6 flex items-center justify-between bg-[#df2929] px-5 py-4 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
                     >
                         LET&apos;S TALK ABOUT YOUR PROJECT
                         <ArrowUpRight size={18} />

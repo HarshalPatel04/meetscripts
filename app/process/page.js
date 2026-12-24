@@ -120,7 +120,7 @@ export default function ProcessPage() {
                     <div className="grid gap-10 pt-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-16 lg:pt-20">
 
                         <div>
-                            <p className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-6 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 <span className="h-px w-8 bg-[#df2929]" />
                                 HOW WE WORK
                             </p>
@@ -144,7 +144,7 @@ export default function ProcessPage() {
 
                             <a
                                 href="#process-steps"
-                                className="mt-8 inline-flex items-center gap-4 border-b border-[#111111] pb-2 text-xs font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
+                                className="mt-8 inline-flex items-center gap-4 border-b border-[#111111] pb-2 text-md font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
                             >
                                 EXPLORE OUR PROCESS
                                 <span className="text-xl">↓</span>
@@ -159,7 +159,7 @@ export default function ProcessPage() {
 
                         {steps.map((step) => (
                             <div key={step.number} className="flex items-center gap-3">
-                                <span className="text-xs font-bold text-[#df2929]">
+                                <span className="text-md font-bold text-[#df2929]">
                                     {step.number}
                                 </span>
 
@@ -214,7 +214,7 @@ export default function ProcessPage() {
 
                                 {/* NUMBER */}
                                 <div className="flex items-center gap-3 lg:block">
-                                    <span className="text-sm font-bold text-[#df2929] lg:text-base">
+                                    <span className="text-md font-bold text-[#df2929] lg:text-base">
                                         {step.number}
                                     </span>
 
@@ -240,7 +240,7 @@ export default function ProcessPage() {
                                 {/* DESCRIPTION AND DETAILS */}
                                 <div>
 
-                                    <p className="max-w-lg text-sm leading-relaxed text-neutral-500 sm:text-base">
+                                    <p className="max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
                                         {step.description}
                                     </p>
 
@@ -248,7 +248,7 @@ export default function ProcessPage() {
                                         {step.details.map((detail) => (
                                             <span
                                                 key={detail}
-                                                className="flex items-center gap-2 text-[13px] font-medium text-neutral-500 sm:text-xs"
+                                                className="flex items-center gap-2 text-[13px] font-medium text-neutral-500 sm:text-md"
                                             >
                                                 <span className="h-1.5 w-1.5 rounded-full bg-[#df2929]" />
                                                 {detail}
@@ -281,7 +281,7 @@ export default function ProcessPage() {
                             EVERY DETAIL HAS A PURPOSE.
                         </span>
 
-                        <span className="text-xs font-semibold text-[#df2929]">
+                        <span className="text-md font-semibold text-[#df2929]">
                             01 — 05
                         </span>
 
@@ -336,7 +336,7 @@ export default function ProcessPage() {
                                 make sure you always know what is happening next.
                             </p>
 
-                            <p className="mt-5 text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-5 text-md leading-relaxed text-neutral-500 sm:text-base">
                                 From the first discussion to final delivery, we believe
                                 working together helps create a result that genuinely fits
                                 your business.
@@ -355,11 +355,11 @@ export default function ProcessPage() {
                                         className="flex items-center justify-between py-5"
                                     >
                                         <div className="flex items-center gap-4">
-                                            <span className="text-xs font-bold text-[#df2929]">
+                                            <span className="text-md font-bold text-[#df2929]">
                                                 0{index + 1}
                                             </span>
 
-                                            <span className="text-sm font-semibold">
+                                            <span className="text-md font-semibold">
                                                 {point}
                                             </span>
                                         </div>
@@ -401,7 +401,7 @@ export default function ProcessPage() {
                             </span>
                         </h2>
 
-                        <p className="max-w-md text-sm leading-relaxed text-white/50 sm:text-base lg:justify-self-end">
+                        <p className="max-w-md text-md leading-relaxed text-white/50 sm:text-base lg:justify-self-end">
                             We keep the way we work straightforward, with a focus on
                             understanding the requirement and making meaningful progress.
                         </p>
@@ -417,7 +417,7 @@ export default function ProcessPage() {
                             >
 
                                 <div className="flex items-center justify-between">
-                                    <span className="text-xs font-bold text-[#df2929]">
+                                    <span className="text-md font-bold text-[#df2929]">
                                         {item.number}
                                     </span>
 
@@ -430,7 +430,7 @@ export default function ProcessPage() {
                                     {item.title}
                                 </h3>
 
-                                <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/50">
+                                <p className="mt-5 max-w-sm text-md leading-relaxed text-white/50">
                                     {item.description}
                                 </p>
 
@@ -480,7 +480,7 @@ export default function ProcessPage() {
 
                         <Link
                             href="/contact"
-                            className="inline-flex w-fit items-center gap-8 bg-[#111111] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
+                            className="inline-flex w-fit items-center gap-8 bg-[#111111] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
                         >
                             START A PROJECT
                             <span className="text-xl">↗</span>

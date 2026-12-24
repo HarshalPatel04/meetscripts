@@ -85,14 +85,14 @@ export default function ServicesPage() {
             {/* HERO */}
             <section className="px-5 pb-10 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>MEETSCRIPTS TECHNOLOGIES</span>
                         <span>OUR SERVICES / 01—05</span>
                     </div>
 
                     <div className="grid gap-12 pt-12 lg:grid-cols-[1.3fr_0.7fr] lg:items-end lg:gap-16 lg:pt-20">
                         <div>
-                            <p className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-6 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 <span className="h-px w-8 bg-[#df2929]" />
                                 WHAT WE BRING TO THE TABLE
                             </p>
@@ -115,7 +115,7 @@ export default function ServicesPage() {
 
                             <Link
                                 href="/contact"
-                                className="mt-8 inline-flex items-center gap-4 border-b border-[#111111] pb-2 text-sm font-bold uppercase tracking-wider transition-colors hover:border-[#df2929] hover:text-[#df2929]"
+                                className="mt-8 inline-flex items-center gap-4 border-b border-[#111111] pb-2 text-md font-bold uppercase tracking-wider transition-colors hover:border-[#df2929] hover:text-[#df2929]"
                             >
                                 LET&apos;S DISCUSS YOUR PROJECT
                                 <span className="text-xl">↗</span>
@@ -130,10 +130,10 @@ export default function ServicesPage() {
                                 href={`#service-${service.number}`}
                                 className="group border-b border-neutral-200 py-4 pr-3 transition-colors hover:text-[#df2929] sm:border-b-0 lg:border-r lg:px-5 lg:first:pl-0 lg:last:border-r-0"
                             >
-                                <span className="block text-xs text-neutral-400">
+                                <span className="block text-md text-neutral-400">
                                     {service.number}
                                 </span>
-                                <span className="mt-2 block text-sm font-semibold">
+                                <span className="mt-2 block text-md font-semibold">
                                     {service.title}
                                 </span>
                             </a>
@@ -147,7 +147,7 @@ export default function ServicesPage() {
                 <div className="mx-auto max-w-[1600px]">
                     <div className="mb-10 flex flex-col justify-between gap-5 sm:mb-16 sm:flex-row sm:items-end">
                         <div>
-                            <p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-4 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 OUR EXPERTISE
                             </p>
 
@@ -156,7 +156,7 @@ export default function ServicesPage() {
                             </h2>
                         </div>
 
-                        <p className="max-w-sm text-sm leading-relaxed text-neutral-500">
+                        <p className="max-w-sm text-md leading-relaxed text-neutral-500">
                             Explore our five core service categories and discover how we can
                             help move your business forward.
                         </p>
@@ -172,7 +172,7 @@ export default function ServicesPage() {
                                 {/* LEFT */}
                                 <div className={`flex min-h-64 flex-col justify-between p-7 sm:p-10 ${service.accent}`}>
                                     <div className="flex items-center justify-between">
-                                        <span className="text-xs font-bold tracking-[0.15em] text-neutral-500">
+                                        <span className="text-md font-bold tracking-[0.15em] text-neutral-500">
                                             SERVICE {service.number}
                                         </span>
 
@@ -186,7 +186,7 @@ export default function ServicesPage() {
                                             {service.title}
                                         </h3>
 
-                                        <p className="mt-4 max-w-md text-sm leading-relaxed text-neutral-600 sm:text-base">
+                                        <p className="mt-4 max-w-md text-md leading-relaxed text-neutral-600 sm:text-base">
                                             {service.description}
                                         </p>
                                     </div>
@@ -195,7 +195,7 @@ export default function ServicesPage() {
                                 {/* RIGHT */}
                                 <div className="flex flex-col justify-between p-7 sm:p-10">
                                     <div>
-                                        <p className="mb-6 text-xs font-bold uppercase tracking-[0.18em] text-neutral-400">
+                                        <p className="mb-6 text-md font-bold uppercase tracking-[0.18em] text-neutral-400">
                                             WHAT&apos;S INCLUDED
                                         </p>
 
@@ -203,7 +203,7 @@ export default function ServicesPage() {
                                             {service.items.map((item) => (
                                                 <span
                                                     key={item}
-                                                    className="border border-neutral-200 px-3 py-2 text-xs font-medium text-neutral-600 transition-colors group-hover:border-neutral-300 group-hover:text-[#111111] sm:px-4 sm:text-sm"
+                                                    className="border border-neutral-200 px-3 py-2 text-md font-medium text-neutral-600 transition-colors group-hover:border-neutral-300 group-hover:text-[#111111] sm:px-4 sm:text-md"
                                                 >
                                                     {item}
                                                 </span>
@@ -213,7 +213,7 @@ export default function ServicesPage() {
 
                                     <Link
                                         href={service.href}
-                                        className="mt-10 inline-flex w-fit items-center gap-3 border-b border-neutral-300 pb-2 text-xs font-bold uppercase tracking-[0.15em] transition-all hover:border-[#df2929] hover:text-[#df2929]"
+                                        className="mt-10 inline-flex w-fit items-center gap-3 border-b border-[#df2929] text-[#df2929] pb-2 text-md font-bold uppercase tracking-[0.15em] transition-all"
                                     >
                                         EXPLORE SERVICE
                                         <span className="text-lg">↗</span>
@@ -228,7 +228,7 @@ export default function ServicesPage() {
             {/* CTA */}
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/15 pb-6 text-[13px] font-semibold uppercase tracking-[0.2em] text-white/50 sm:text-md">
                         <span>HAVE A PROJECT IN MIND?</span>
                         <span>LET&apos;S CREATE SOMETHING GREAT</span>
                     </div>
@@ -249,7 +249,7 @@ export default function ServicesPage() {
 
                         <Link
                             href="/contact"
-                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
+                            className="inline-flex w-fit items-center gap-8 bg-[#df2929] px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-[#111111]"
                         >
                             START A PROJECT
                             <span className="text-xl">↗</span>

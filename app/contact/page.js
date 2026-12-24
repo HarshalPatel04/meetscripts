@@ -24,14 +24,14 @@ export default function ContactPage() {
             {/* HERO */}
             <section className="px-5 pb-16 pt-6 sm:px-8 sm:pt-6 lg:px-12 lg:pb-10">
                 <div className="mx-auto max-w-[1600px]">
-                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-neutral-200 pb-5 text-[13px] font-semibold uppercase tracking-[0.2em] text-neutral-500 sm:text-md">
                         <span>CONTACT MEETSCRIPTS</span>
                         <span>LET&apos;S START A CONVERSATION</span>
                     </div>
 
                     <div className="grid gap-10 pt-14 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:gap-16 lg:pt-20">
                         <div>
-                            <p className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-6 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 <span className="h-px w-8 bg-[#df2929]" />
                                 HAVE A PROJECT IN MIND?
                             </p>
@@ -58,7 +58,7 @@ export default function ContactPage() {
                     {/* CONTACT INFORMATION */}
                     <div className="flex flex-col justify-between">
                         <div>
-                            <p className="mb-5 text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                            <p className="mb-5 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                 GET IN TOUCH
                             </p>
 
@@ -68,7 +68,7 @@ export default function ContactPage() {
                                 <span className="text-[#df2929]">a conversation.</span>
                             </h2>
 
-                            <p className="mt-6 max-w-md text-sm leading-relaxed text-neutral-500 sm:text-base">
+                            <p className="mt-6 max-w-md text-md leading-relaxed text-neutral-500 sm:text-base">
                                 Not sure which service fits your requirement? That&apos;s
                                 okay. Start with your goal and we&apos;ll talk through the
                                 options.
@@ -131,7 +131,7 @@ export default function ContactPage() {
                     <div className="border border-neutral-200 bg-white p-6 sm:p-9 lg:p-11">
                         <div className="flex flex-wrap items-start justify-between gap-4 border-b border-neutral-200 pb-7">
                             <div>
-                                <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#df2929]">
+                                <p className="text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                                     PROJECT ENQUIRY
                                 </p>
 
@@ -139,7 +139,7 @@ export default function ContactPage() {
                                     Tell us about your project.
                                 </h2>
 
-                                <p className="mt-2 text-sm text-neutral-500">
+                                <p className="mt-2 text-md text-neutral-500">
                                     Share the basics. We&apos;ll take it from there.
                                 </p>
                             </div>
@@ -259,13 +259,13 @@ export default function ContactPage() {
 
                             <button
                                 type="submit"
-                                className="flex w-full items-center justify-between gap-5 bg-[#df2929] px-6 py-5 text-xs font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
+                                className="flex w-full items-center justify-between gap-5 bg-[#df2929] px-6 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
                             >
                                 SEND PROJECT ENQUIRY
                                 <span className="text-xl">↗</span>
                             </button>
 
-                            <p className="text-center text-xs leading-relaxed text-neutral-400">
+                            <p className="text-center text-md leading-relaxed text-neutral-400">
                                 Submitting opens your default email application with your
                                 enquiry details. No information is stored on this website.
                             </p>
@@ -278,7 +278,7 @@ export default function ContactPage() {
             <section className="bg-[#111111] px-5 py-10 text-white sm:px-8 lg:px-12 lg:py-10">
                 <div className="mx-auto flex max-w-[1600px] flex-col justify-between gap-8 sm:flex-row sm:items-center">
                     <div>
-                        <p className="text-xs font-bold uppercase tracking-[0.2em] text-white/50">
+                        <p className="text-md font-bold uppercase tracking-[0.2em] text-white/50">
                             NOT READY TO SEND AN ENQUIRY?
                         </p>
 
@@ -289,7 +289,7 @@ export default function ContactPage() {
 
                     <Link
                         href="/services"
-                        className="inline-flex w-fit items-center gap-6 border border-white/30 px-6 py-4 text-xs font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:bg-[#df2929]"
+                        className="inline-flex w-fit items-center gap-6 border border-white/30 px-6 py-4 text-md font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:bg-[#df2929]"
                     >
                         EXPLORE OUR SERVICES
                         <span className="text-xl">↗</span>

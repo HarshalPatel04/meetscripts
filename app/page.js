@@ -173,7 +173,7 @@ export default function Home() {
 
           <div className="mx-auto max-w-5xl text-center">
 
-            <p className="mb-8 flex items-center justify-center gap-3 text-[10px] font-bold uppercase tracking-[0.25em] text-[#df2929] sm:text-xs">
+            <p className="mb-8 flex items-center justify-center gap-3 text-md font-bold uppercase tracking-[0.25em] text-[#df2929] sm:text-md">
               <span className="h-px w-8 bg-[#df2929]" />
               DESIGN · DIGITAL · CREATIVE
               <span className="h-px w-8 bg-[#df2929]" />
@@ -189,7 +189,7 @@ export default function Home() {
               </span>
             </h1>
 
-            <p className="mx-auto mt-9 max-w-xl text-sm leading-relaxed text-neutral-500 sm:text-base lg:text-lg">
+            <p className="mx-auto mt-9 max-w-xl text-md leading-relaxed text-neutral-500 sm:text-base lg:text-lg">
               We turn business ideas into meaningful brand experiences
               through design, technology and creativity.
             </p>
@@ -198,7 +198,7 @@ export default function Home() {
 
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-7 bg-[#df2929] rounded-lg px-7 py-4 text-[10px] font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
+                className="inline-flex items-center gap-7 bg-[#df2929] rounded-lg px-7 py-4 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#111111]"
               >
                 START A PROJECT
                 <span className="text-lg">↗</span>
@@ -206,7 +206,7 @@ export default function Home() {
 
               <Link
                 href="#services"
-                className="inline-flex items-center gap-3 border-b border-neutral-300 pb-2 text-[10px] font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
+                className="inline-flex items-center gap-3 border-b border-neutral-300 pb-2 text-md font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
               >
                 WHAT WE DO
                 <span className="text-lg">↓</span>
@@ -241,7 +241,7 @@ export default function Home() {
             </span>
           </h2>
 
-          <p className="max-w-md text-sm leading-relaxed text-neutral-500 lg:justify-self-end sm:text-base">
+          <p className="max-w-md text-md leading-relaxed text-neutral-500 lg:justify-self-end sm:text-base">
             We bring different creative disciplines together to help
             businesses build their identity, communicate their value
             and reach the right audience.
@@ -261,7 +261,7 @@ export default function Home() {
           {/* SECTION HEADER */}
           <div className="mb-8 flex flex-wrap items-end justify-between gap-5">
             <div>
-              <p className="mb-4 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+              <p className="mb-4 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                 <span className="h-px w-7 bg-[#df2929]" />
                 MEETSCRIPTS AT A GLANCE
               </p>
@@ -271,7 +271,7 @@ export default function Home() {
               </h2>
             </div>
 
-            <p className="max-w-sm text-sm leading-relaxed text-neutral-500">
+            <p className="max-w-sm text-md leading-relaxed text-neutral-500">
               Different creative skills, connected by one purpose:
               helping your business move forward.
             </p>
@@ -320,7 +320,7 @@ export default function Home() {
                     <AnimatedCounter value={item.value} duration={2200} />
                   </span>
 
-                  <span className="text-sm text-white/40">
+                  <span className="text-md text-white/40">
                     ↗
                   </span>
                 </div>
@@ -328,11 +328,11 @@ export default function Home() {
                 {/* DESCRIPTION */}
                 <div className="min-h-[145px] bg-white border-t border-[#df2929] px-5 py-6 sm:min-h-[165px] sm:px-7 lg:px-8">
 
-                  <h3 className="text-sm font-bold uppercase leading-snug tracking-[-0.02em] sm:text-base">
+                  <h3 className="text-md font-bold uppercase leading-snug tracking-[-0.02em] sm:text-base">
                     {item.title}
                   </h3>
 
-                  <p className="mt-4 text-xs leading-relaxed text-neutral-500 sm:text-sm">
+                  <p className="mt-4 text-md leading-relaxed text-neutral-500 sm:text-md">
                     {item.description}
                   </p>
 
@@ -349,7 +349,7 @@ export default function Home() {
               DESIGN · DIGITAL · PRINT · VIDEO · MARKETING
             </span>
 
-            <span className="text-[10px] font-bold uppercase tracking-[0.15em] text-[#df2929]">
+            <span className="text-md font-bold uppercase tracking-[0.15em] text-[#df2929]">
               ONE CREATIVE PARTNER. MANY POSSIBILITIES.
             </span>
           </div>
@@ -371,7 +371,7 @@ export default function Home() {
           <div className="flex flex-col justify-between gap-5 border-b border-neutral-200 pb-8 sm:flex-row sm:items-end">
 
             <div>
-              <p className="mb-5 flex items-center gap-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+              <p className="mb-5 flex items-center gap-3 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                 <span className="h-px w-7 bg-[#df2929]" />
                 WHAT WE DO
               </p>
@@ -383,7 +383,7 @@ export default function Home() {
               </h2>
             </div>
 
-            <p className="max-w-sm text-sm leading-relaxed text-neutral-500">
+            <p className="max-w-sm text-md leading-relaxed text-neutral-500">
               Everything you need to build your brand, create meaningful
               experiences and reach your audience.
             </p>
@@ -434,7 +434,7 @@ export default function Home() {
                 {/* TOP */}
                 <div className="flex items-center justify-between">
 
-                  <span className="text-xs font-bold tracking-wider text-[#df2929]">
+                  <span className="text-md font-bold tracking-wider text-[#df2929]">
                     {service.number}
                   </span>
 
@@ -451,7 +451,7 @@ export default function Home() {
                     {service.title}
                   </h3>
 
-                  <p className="mt-3 max-w-sm text-sm leading-relaxed text-neutral-500">
+                  <p className="mt-3 max-w-sm text-md leading-relaxed text-neutral-500">
                     {service.description}
                   </p>
 
@@ -460,11 +460,11 @@ export default function Home() {
                 {/* BOTTOM */}
                 <div className="flex items-center justify-between gap-3 border-t border-[#df2929] pt-4">
 
-                  <span className="text-[9px] font-bold uppercase tracking-[0.12em] text-neutral-400 sm:text-[10px]">
+                  <span className="text-[9px] font-bold uppercase tracking-[0.12em] text-neutral-400 sm:text-md">
                     EXPLORE SERVICE
                   </span>
 
-                  <span className="text-xs font-semibold text-[#df2929] transition-transform group-hover:translate-x-1">
+                  <span className="text-md font-semibold text-[#df2929] transition-transform group-hover:translate-x-1">
                     →
                   </span>
 
@@ -492,7 +492,7 @@ export default function Home() {
           <div className="flex flex-wrap items-end justify-between gap-6">
 
             <div>
-              <p className="mb-4 text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+              <p className="mb-4 text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                 A FEW THINGS WE'VE CREATED
               </p>
 
@@ -503,7 +503,7 @@ export default function Home() {
 
             <Link
               href="/work"
-              className="inline-flex items-center gap-3 border-b border-[#111111] pb-2 text-[10px] font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
+              className="inline-flex items-center gap-3 border-b border-[#111111] pb-2 text-md font-bold uppercase tracking-[0.15em] transition-colors hover:border-[#df2929] hover:text-[#df2929]"
             >
               VIEW ALL WORK
               <span className="text-lg">↗</span>
@@ -567,7 +567,7 @@ export default function Home() {
 
             <div>
 
-              <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#df2929]">
+              <p className="text-md font-bold uppercase tracking-[0.2em] text-[#df2929]">
                 HAVE SOMETHING IN MIND?
               </p>
 
@@ -579,7 +579,7 @@ export default function Home() {
                 </span>
               </h2>
 
-              <p className="mt-6 max-w-lg text-sm leading-relaxed text-neutral-500 sm:text-base">
+              <p className="mt-6 max-w-lg text-md leading-relaxed text-neutral-500 sm:text-base">
                 Tell us about your business, your idea or the
                 challenge you're trying to solve.
               </p>
@@ -588,7 +588,7 @@ export default function Home() {
 
             <Link
               href="/contact"
-              className="inline-flex w-fit items-center gap-8 bg-[#111111] rounded-2xl px-7 py-5 text-[10px] font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#df2929]"
+              className="inline-flex w-fit items-center gap-8 bg-[#111111] rounded-2xl px-7 py-5 text-md font-bold uppercase tracking-[0.15em] text-white transition-colors hover:bg-[#df2929]"
             >
               LET'S TALK
               <span className="text-xl">↗</span>
