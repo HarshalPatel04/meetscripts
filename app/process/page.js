@@ -209,7 +209,7 @@ export default function ProcessPage() {
                         {steps.map((step, index) => (
                             <article
                                 key={step.number}
-                                className="group relative grid gap-6 border-b border-neutral-200 py-10 transition-colors hover:bg-white sm:grid-cols-[80px_1fr_0.8fr] sm:gap-10 sm:px-5 lg:grid-cols-[100px_1.1fr_0.9fr_100px] lg:items-center lg:py-14"
+                                className="group relative grid gap-6 border-b border-neutral-200 py-10 transition-colors hover:bg-white sm:grid-cols-[80px_1fr_0.8fr] sm:gap-10 sm:px-5 lg:grid-cols-[100px_1.1fr_0.9fr_100px] lg:items-center lg:py-12"
                             >
 
                                 {/* NUMBER */}

@@ -2,6 +2,8 @@ import "./globals.css";
 
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import ScrollReveal from "@/components/ScrollReveal";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
 export const metadata = {
   title: "Meetscripts Technologies | Creative, Digital & Marketing Solutions",
@@ -34,10 +36,14 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className="min-h-screen bg-white text-[#111111] antialiased">
-        <Header />
-        {children}
-        <Footer />
-      </body>
+        <ScrollReveal >
+          <Header />
+          {children}
+          <Footer />
+        </ScrollReveal >
+
+        <WhatsAppButton />
+      </body >
     </html>
   );
 }

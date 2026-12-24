@@ -1,12 +1,9 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import BrandMarquee from "@/components/BrandMarquee";
-
-export const metadata = {
-  title: "Meetscripts Technologies | Creative Work That Matters",
-  description:
-    "Creative design, printing, video animation, website development and marketing for growing businesses.",
-};
 
 const services = [
   {
@@ -100,6 +97,68 @@ const projects = [
   },
 ];
 
+function AnimatedCounter({ value, duration = 2000 }) {
+  const ref = useRef(null);
+  const [count, setCount] = useState(0);
+  const [started, setStarted] = useState(false);
+
+  const numericValue = Number(value.replace(/[^0-9]/g, ""));
+  const suffix = value.replace(/[0-9,]/g, "");
+
+  useEffect(() => {
+    const element = ref.current;
+    if (!element) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setStarted(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.5 }
+    );
+
+    observer.observe(element);
+
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!started) return;
+
+    let animationFrame;
+    const startTime = performance.now();
+
+    const animate = (currentTime) => {
+      const elapsed = currentTime - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+
+      // Smooth ease-out animation
+      const easedProgress = 1 - Math.pow(1 - progress, 4);
+
+      setCount(Math.floor(numericValue * easedProgress));
+
+      if (progress < 1) {
+        animationFrame = requestAnimationFrame(animate);
+      } else {
+        setCount(numericValue);
+      }
+    };
+
+    animationFrame = requestAnimationFrame(animate);
+
+    return () => cancelAnimationFrame(animationFrame);
+  }, [started, numericValue, duration]);
+
+  return (
+    <span ref={ref}>
+      {count.toLocaleString("en-IN")}
+      {suffix}
+    </span>
+  );
+}
+
 export default function Home() {
   return (
     <main className="bg-white text-[#111111]">
@@ -108,7 +167,7 @@ export default function Home() {
           HERO — TAGLINE ONLY
       ================================================== */}
 
-      <section className="relative flex min-h-[calc(90svh-5rem)] items-center px-5 py-24 sm:px-8 lg:px-12">
+      <section className="relative flex min-h-[calc(90svh-5rem)] items-center px-5 py-12 sm:px-8 lg:px-12">
 
         <div className="mx-auto w-full max-w-[1600px]">
 
@@ -158,7 +217,7 @@ export default function Home() {
           </div>
 
           {/* SMALL BOTTOM LINE */}
-          <div className="absolute bottom-7 left-5 right-5 flex items-center justify-between border-t border-neutral-200 pt-4 text-[9px] font-bold uppercase tracking-[0.16em] text-neutral-400 sm:left-8 sm:right-8 lg:left-12 lg:right-12">
+          <div className="absolute bottom-0 left-5 right-5 flex items-center justify-between border-t border-neutral-200 pt-4 text-[9px] font-bold uppercase tracking-[0.16em] text-neutral-400 sm:left-8 sm:right-8 lg:left-12 lg:right-12">
             <span>MEETSCRIPTS TECHNOLOGIES</span>
             <span>MADE WITH PURPOSE.</span>
           </div>
@@ -170,9 +229,9 @@ export default function Home() {
           SHORT BRAND STATEMENT
       ================================================== */}
 
-      <section className="px-5 py-16 sm:px-8 lg:px-12 lg:py-24">
+      <section className="px-5 py-16 sm:px-8 lg:px-12 lg:py-12">
 
-        <div className="mx-auto grid max-w-[1600px] gap-8 border-y border-neutral-200 py-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:py-14">
+        <div className="mx-auto grid max-w-[1600px] gap-8 border-y border-neutral-200 py-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-end lg:py-12">
 
           <h2 className="text-3xl font-semibold leading-[1.08] tracking-[-0.055em] sm:text-4xl lg:text-5xl">
             One creative partner.
@@ -196,7 +255,7 @@ export default function Home() {
     EXPERIENCE & STUDIO HIGHLIGHTS
 ================================================== */}
 
-      <section className="px-5 py-16 sm:px-8 lg:px-12 lg:py-24">
+      <section className="px-5 py-16 sm:px-8 lg:px-12 lg:py-12">
         <div className="mx-auto max-w-[1600px]">
 
           {/* SECTION HEADER */}
@@ -258,7 +317,7 @@ export default function Home() {
                 {/* NUMBER STRIP */}
                 <div className="flex min-h-[105px] items-center justify-between px-5 py-6 sm:min-h-[125px] sm:px-7 lg:px-8">
                   <span className="text-4xl font-semibold tracking-[-0.07em] text-[#df2929] sm:text-5xl lg:text-6xl">
-                    {item.value}
+                    <AnimatedCounter value={item.value} duration={2200} />
                   </span>
 
                   <span className="text-sm text-white/40">
@@ -304,7 +363,7 @@ export default function Home() {
 
       <section
         id="services"
-        className="scroll-mt-24 px-5 py-16 sm:px-8 lg:px-12 lg:py-24"
+        className="scroll-mt-24 px-5 py-16 sm:px-8 lg:px-12 lg:py-12"
       >
         <div className="mx-auto max-w-[1600px]">
 
@@ -426,7 +485,7 @@ export default function Home() {
           SELECTED WORK — NOT IN HERO
       ================================================== */}
 
-      <section className="bg-[#f7f7f5] px-5 py-16 sm:px-8 lg:px-12 lg:py-24">
+      <section className="bg-[#f7f7f5] px-5 py-16 sm:px-8 lg:px-12 lg:py-12">
 
         <div className="mx-auto max-w-[1600px]">
 
